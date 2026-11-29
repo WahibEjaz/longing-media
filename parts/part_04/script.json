@@ -7,62 +7,48 @@
  "reel_number": 4,
  "chapter": 2,
  "byline": false,
- "notes": "Chapter 2 middle (plan row 2.2): the shed, the disguise, Earth weight inside the shield. Triple hook: context (he snuck an Earth girl into his city), lean (a city taught to fear her), snapback (she took off her suit and his stomach dropped), paid off by 'she looked even more like an earth person'. Ends on Allen realizing he doesn't know why.",
+ "notes": "Chapter 2 middle (plan row 2.2). Desire hook (v2, 29 Nov): a boy starting to doubt what his city told him, open loop on 'one question', paid off at the very end by 'he didn't know', then straight to the CTA.",
  "sentences": [
   {
    "part": "hook",
-   "text": "He snuck a girl from Earth into his city.",
+   "text": "This is the moment a boy started to doubt what his city told him.",
    "pause": 0.4,
-   "y": 300,
-   "cap": "He snuck a girl from *Earth* / into his city."
+   "y": 280,
+   "cap": "This is the moment / a boy started to **doubt** / what his city told him."
   },
   {
    "part": "hook",
-   "text": "A city taught to fear her.",
-   "pause": 0.5,
+   "text": "It began with one question from a girl he wasn't allowed to meet.",
+   "pause": 0.6,
    "y": 300,
-   "cap": "A city taught / to **fear** her."
-  },
-  {
-   "part": "hook",
-   "text": "Then she took off her suit, and his stomach dropped.",
-   "pause": 0.7,
-   "y": 260,
-   "cap": "Then she took off her suit, / and his stomach *dropped.*"
+   "cap": "It began with *one question* / from a girl he wasn't / allowed to meet."
   },
   {
    "part": "story",
-   "text": "Without it, she looked even more like an earth person.",
-   "pause": 0.4,
+   "text": "He dressed her in an old jacket and a cap.",
+   "pause": 0.3,
    "y": 300,
-   "cap": "Without it, she looked / even more like / an *earth person.*"
-  },
-  {
-   "part": "story",
-   "text": "So he found her an old jacket and a cap.",
-   "pause": 0.4,
-   "y": 300,
-   "cap": "So he found her / an old jacket and a **cap.**"
+   "cap": "He dressed her / in an old jacket / and a **cap.**"
   },
   {
    "part": "story",
    "text": "Don't look at the sky. And walk like you're bored.",
-   "pause": 0.6,
+   "pause": 0.5,
    "y": 300,
    "cap": "*Don't look at the sky.* | *And walk like* / *you're bored.*",
    "style": "voice"
   },
   {
    "part": "story",
-   "text": "Inside the city, she almost fell over.",
-   "pause": 0.4,
+   "text": "One step inside, she almost fell over.",
+   "pause": 0.3,
    "y": 300,
-   "cap": "Inside the city, / she almost **fell over.**"
+   "cap": "One step inside, / she almost **fell over.**"
   },
   {
    "part": "story",
    "text": "Why am I so heavy?",
-   "pause": 0.5,
+   "pause": 0.4,
    "y": 260,
    "cap": "*Why am I* / *so heavy?*",
    "style": "voice"
@@ -70,35 +56,45 @@
   {
    "part": "story",
    "text": "It's the same as Earth in here.",
-   "pause": 0.5,
+   "pause": 0.4,
    "y": 260,
    "cap": "*It's the same* / *as Earth in here.*",
    "style": "voice"
   },
   {
    "part": "story",
-   "text": "You keep Earth's weight on the moon? Why?",
-   "pause": 0.6,
+   "text": "You keep Earth's weight on the moon?",
+   "pause": 0.3,
    "y": 260,
-   "cap": "*You keep Earth's weight* / *on the moon?* | *Why?*",
+   "cap": "*You keep Earth's weight* / *on the moon?*",
    "style": "voice"
   },
   {
    "part": "story",
-   "text": "He opened his mouth and realized he didn't know.",
-   "pause": 0.9,
+   "text": "Why?",
+   "pause": 0.5,
    "y": 300,
-   "cap": "He opened his mouth / and realized / he **didn't know.**"
+   "cap": "*Why?*",
+   "style": "voice",
+   "big": true
+  },
+  {
+   "part": "story",
+   "text": "He opened his mouth and realized he didn't know.",
+   "pause": 0.6,
+   "y": 300,
+   "cap": "He opened his mouth / and realized / he **didn't know.**",
+   "hit": true
   },
   {
    "part": "cta",
    "text": "Follow for part five.",
-   "pause": 1.4,
+   "pause": 0.6,
    "y": 1150,
    "cap": "**Follow** for part five."
   }
  ],
- "caption": "He snuck a girl from Earth into his city. A city taught to fear her.\nChapter 2, part 2.\nWhat would you show her first?\nRead Chapter 2 free on Royal Road: royalroad.com/fiction/206987/longing\n#longingmoonstory #scifi #webnovel #animation #bookstagram",
+ "caption": "This is the moment a boy started to doubt what his city told him.\nChapter 2, part 2.\nWhat would you have answered her?\nRead Chapter 2 free on Royal Road: royalroad.com/fiction/206987/longing\n#longingmoonstory #scifi #webnovel #animation #bookstagram",
  "shots": [
   {
    "file": "images/01_shed.jpg",
@@ -123,7 +119,7 @@
  ],
  "scenes": [
   {
-   "img": "../../assets/places/lunar_land.jpg",
+   "img": "images/04_unsure.jpg",
    "from": 0,
    "cam0": [
     384,
@@ -132,60 +128,43 @@
    ],
    "cam1": [
     384,
-    640,
+    720,
     1.1
    ],
    "shade": "top"
   },
   {
-   "img": "../../assets/places/lunar_land.jpg",
+   "img": "images/01_shed.jpg",
    "from": 1,
    "cam0": [
     384,
-    640,
-    1.1
+    700,
+    1.04
    ],
    "cam1": [
     420,
-    600,
-    1.2
-   ],
-   "shade": "top"
-  },
-  {
-   "img": "images/01_shed.jpg",
-   "from": 2,
-   "cam0": [
-    384,
-    688,
-    1.12
-   ],
-   "cam1": [
-    384,
-    688,
-    1.0
-   ],
-   "shade": "top",
-   "dim_from": 2,
-   "dim": 0.25
-  },
-  {
-   "img": "images/01_shed.jpg",
-   "from": 3,
-   "cam0": [
-    384,
-    688,
-    1.0
-   ],
-   "cam1": [
-    384,
-    640,
-    1.1
+    720,
+    1.14
    ],
    "shade": "top"
   },
   {
    "img": "images/02_disguise.jpg",
+   "from": 2,
+   "cam0": [
+    384,
+    688,
+    1.0
+   ],
+   "cam1": [
+    384,
+    640,
+    1.1
+   ],
+   "shade": "top"
+  },
+  {
+   "img": "images/03_heavy.jpg",
    "from": 4,
    "cam0": [
     384,
@@ -194,83 +173,68 @@
    ],
    "cam1": [
     384,
-    640,
+    660,
     1.1
    ],
    "shade": "top"
   },
   {
-   "img": "images/03_heavy.jpg",
+   "img": "images/04_unsure.jpg",
    "from": 6,
    "cam0": [
     384,
-    688,
-    1.0
+    700,
+    1.04
    ],
    "cam1": [
     384,
-    640,
-    1.1
-   ],
-   "shade": "top"
-  },
-  {
-   "img": "images/04_unsure.jpg",
-   "from": 8,
-   "cam0": [
-    384,
-    688,
+    700,
     1.0
-   ],
-   "cam1": [
-    384,
-    660,
-    1.08
    ],
    "shade": "top"
   },
   {
    "img": "images/03_heavy.jpg",
-   "from": 9,
+   "from": 7,
    "cam0": [
     384,
-    640,
+    660,
     1.1
    ],
    "cam1": [
-    384,
-    688,
-    1.0
+    330,
+    700,
+    1.25
    ],
    "shade": "top"
   },
   {
    "img": "images/04_unsure.jpg",
-   "from": 10,
+   "from": 9,
    "cam0": [
     384,
-    660,
+    720,
     1.08
    ],
    "cam1": [
     384,
-    640,
-    1.16
+    740,
+    1.2
    ],
    "shade": "top"
   },
   {
    "img": "../../assets/places/lunar_land.jpg",
-   "from": 11,
+   "from": 10,
    "cam0": [
-    384,
-    640,
-    1.06
-   ],
-   "cam1": [
     384,
     688,
     1.0
+   ],
+   "cam1": [
+    384,
+    660,
+    1.05
    ],
    "shade": "top"
   }

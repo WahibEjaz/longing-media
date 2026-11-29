@@ -13,6 +13,7 @@ Captions work exactly as in render2.py: in "cap", ' | ' = new block, ' / ' = new
 "byline": true (every 5th reel) adds "a story by Wahib" under the LONGING title at the end.
 """
 import json, os, subprocess, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
@@ -26,6 +27,7 @@ assert [s["text"] for s in S] == [s["text"] for s in SC], "script and narration 
 FPS, W, H = 30, 1080, 1920
 DUR = T["duration"] + 0.6
 XF, LEAD = 0.35, 0.25
+PUNCH = 0.5
 from pathlib import Path
 REPO = Path(__file__).resolve().parent.parent
 ROOT = str(Path(SCRIPT).resolve().parent) + "/"   # scene images are relative to the script's folder
@@ -85,6 +87,8 @@ def shot(sc, t):
     k = ease((t - sc["start"]) / max(0.1, sc["end"] + XF - sc["start"]))
     (x0_, y0_, z0), (x1_, y1_, z1) = sc["cam0"], sc["cam1"]
     cx, cy, z = x0_ + (x1_ - x0_) * k, y0_ + (y1_ - y0_) * k, z0 + (z1 - z0) * k
+    if sc is scenes[0] and t < PUNCH:                      # scroll-stopper: settle from a punch-in
+        z *= 1 + 0.09 * (1 - ease(t / PUNCH))
     vw = IW / z
     vh = vw * H / W
     x0 = min(max(cx - vw / 2, 0), IW - vw)
@@ -141,8 +145,6 @@ def frame(t):
     if e:
         img = Image.alpha_composite(img, with_alpha(ENDT, e))
     out = min(fade(t, -1, DUR, 0.6), 1.0)
-    if t < 0.3:
-        out = min(out, 0.35 + t / 0.3 * 0.65)                # quick fade-in from near black
     if out < 1:
         img = Image.blend(Image.new("RGBA", (W, H), (0, 0, 0, 255)), img, out)
     return img.convert("RGB").tobytes()
@@ -207,6 +209,12 @@ for bi, b in enumerate(blocks):
         end = nxt if nxt - toks[-1]["e"] < 0.8 else toks[-1]["e"] + 0.5
     else:
         end = DUR
+    if bi == 0:                                            # title card: whole first line at frame 0, popping in
+        pop = "\\fscx118\\fscy118\\t(0,260,\\fscx100\\fscy100)"
+        out_lines = [" ".join("{\\r" + STY[t["st"]] + pop + "}" + t["w"].replace("{", "").replace("}", "") for t in line)
+                     for line in b["lines"]]
+        events.append(f"Dialogue: 0,{ts(0)},{ts(end)},Base,,0,0,0,,{{\\an8\\pos(540,{b['y']})\\fad(0,0)}}" + "\\N".join(out_lines))
+        continue
     for n, tok in enumerate(toks):
         s0 = start if n == 0 else tok["s"]
         e0 = toks[n + 1]["s"] if n + 1 < len(toks) else end
@@ -249,13 +257,32 @@ for b in blocks:
 for sc in scenes:
     print(f"scene {sc['img'].split('/')[-1]:16s} {sc['start']:6.2f} -> {sc['end']:6.2f}")
 
+# ---------- sound design ----------
+import numpy as np, soundfile as sf
+from sfx import build_track, SR as SFX_SR
+voice, vsr = sf.read(WAV, dtype="float32")
+voice = voice if voice.ndim == 1 else voice.mean(axis=1)
+v_rms = float(np.sqrt(np.mean(voice[np.abs(voice) > 0.01] ** 2)))
+v_peak = float(np.percentile(np.abs(voice), 99.9))
+hits = [S[i]["start"] for i, s in enumerate(SC) if s.get("hit")]
+sfx_events = [("impact", 0.0)]
+for h in hits:
+    sfx_events += [("riser_to", h), ("impact", h)]
+for sc in scenes[1:]:
+    if all(abs(sc["start"] - h) > 0.45 for h in hits):
+        sfx_events.append(("swoosh", sc["start"] + 0.05))
+SFX_PATH = OUT.replace(".mp4", ".sfx.wav")
+sf.write(SFX_PATH, build_track(DUR, sfx_events, v_rms, v_peak), SFX_SR)
+print("sound:", len(hits), "hits,", sum(1 for e in sfx_events if e[0] == "swoosh"), "swooshes")
+
 fonts = str(REPO / "fonts")
 cmd = ["ffmpeg", "-y", "-v", "error",
        "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-       "-i", WAV,
+       "-i", WAV, "-i", SFX_PATH,
        "-filter_complex",
        f"[0:v]ass={ASS_PATH}:fontsdir={fonts},format=yuv420p[v];"
-       f"[1:a]apad=whole_dur={DUR},loudnorm=I=-15:TP=-1.5:LRA=7,aresample=48000[a]",
+       f"[1:a]aresample=48000,apad=whole_dur={DUR}[n];[2:a]aresample=48000[s];"
+       f"[n][s]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-15:TP=-1.5:LRA=9,aresample=48000[a]",
        "-map", "[v]", "-map", "[a]", "-t", f"{DUR:.2f}",
        "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-profile:v", "high",
        "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", OUT]

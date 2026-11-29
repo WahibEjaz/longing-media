@@ -7,28 +7,21 @@
  "reel_number": 5,
  "chapter": 2,
  "byline": true,
- "notes": "Chapter 2 end (plan row 2.3): the patrol, the blond strand, the run, hiding in the farm rows, becoming friends. 5th reel: adds the free-to-read line and the byline. The bio has no link yet (26 Nov 2026), so the line points to the caption.",
+ "notes": "Chapter 2 end (plan row 2.3). Desire hook (v2, 29 Nov): the night a scared boy and a fearless girl became friends, open loop on 'one strand of hair', paid off at the end by her line. 5th reel: free-to-read line + byline; the bio has no link yet, so it points to the caption.",
  "sentences": [
   {
    "part": "hook",
-   "text": "An Earth girl, hiding on the moon.",
+   "text": "This is the night a scared boy and a fearless girl became friends.",
    "pause": 0.4,
-   "y": 300,
-   "cap": "An *Earth girl,* / hiding on the moon."
+   "y": 240,
+   "cap": "This is the night / a scared boy / and a fearless girl / became **friends.**"
   },
   {
    "part": "hook",
-   "text": "One slip, and she'd be caught.",
-   "pause": 0.5,
+   "text": "And it started with one strand of hair.",
+   "pause": 0.6,
    "y": 300,
-   "cap": "One slip, / and she'd be **caught.**"
-  },
-  {
-   "part": "hook",
-   "text": "Then one strand of hair slipped out.",
-   "pause": 0.7,
-   "y": 260,
-   "cap": "Then one strand of hair / *slipped out.*"
+   "cap": "And it started / with *one strand of hair.*"
   },
   {
    "part": "story",
@@ -39,19 +32,10 @@
   },
   {
    "part": "story",
-   "text": "Walk like you're bored.",
-   "pause": 0.5,
-   "y": 260,
-   "cap": "*Walk like* / *you're bored.*",
-   "style": "voice"
-  },
-  {
-   "part": "story",
-   "text": "The officer saw the blond strand under her cap.",
+   "text": "One blond strand had slipped out of her cap.",
    "pause": 0.4,
    "y": 250,
-   "cap": "The officer saw / the **blond strand** / under her cap.",
-   "say": "The officer saw the blond strand , under her cap."
+   "cap": "One **blond strand** / had slipped out of her cap."
   },
   {
    "part": "story",
@@ -73,7 +57,8 @@
    "text": "Run!",
    "pause": 0.4,
    "y": 300,
-   "cap": "**Run!**"
+   "cap": "**Run!**",
+   "hit": true
   },
   {
    "part": "story",
@@ -95,31 +80,25 @@
    "pause": 0.6,
    "y": 260,
    "cap": "*That was the best thing* / *that has ever* / *happened to me.*",
-   "style": "voice"
-  },
-  {
-   "part": "story",
-   "text": "That night, they became friends.",
-   "pause": 0.8,
-   "y": 300,
-   "cap": "That night, / they became **friends.**"
+   "style": "voice",
+   "hit": true
   },
   {
    "part": "cta",
    "text": "Chapter two is free to read on Royal Road. The link is in the caption.",
-   "pause": 0.6,
+   "pause": 0.5,
    "y": 1150,
    "cap": "*Chapter two* is free to read / on **Royal Road.** | The link is / in the caption."
   },
   {
    "part": "cta",
    "text": "Follow for part six.",
-   "pause": 1.4,
+   "pause": 0.6,
    "y": 1150,
    "cap": "**Follow** for part six."
   }
  ],
- "caption": "An Earth girl, hiding on the moon. Then one strand of hair slipped out.\nChapter 2, part 3.\nWould you have run too?\nRead Chapter 2 free on Royal Road: royalroad.com/fiction/206987/longing\n#longingmoonstory #scifi #webnovel #animation #bookstagram",
+ "caption": "This is the night a scared boy and a fearless girl became friends.\nChapter 2, part 3.\nWould you have run too?\nRead Chapter 2 free on Royal Road: royalroad.com/fiction/206987/longing\n#longingmoonstory #scifi #webnovel #animation #bookstagram",
  "shots": [
   {
    "file": "images/01_patrol.jpg",
@@ -144,40 +123,23 @@
  ],
  "scenes": [
   {
-   "img": "images/02_strand.jpg",
+   "img": "images/04_farm.jpg",
    "from": 0,
    "cam0": [
     384,
-    688,
+    700,
     1.0
    ],
    "cam1": [
     384,
-    688,
-    1.08
+    700,
+    1.1
    ],
    "shade": "top"
   },
   {
-   "img": "images/01_patrol.jpg",
-   "from": 1,
-   "cam0": [
-    384,
-    688,
-    1.0
-   ],
-   "cam1": [
-    384,
-    660,
-    1.1
-   ],
-   "shade": "top",
-   "dim_from": 1,
-   "dim": 0.2
-  },
-  {
    "img": "images/02_strand.jpg",
-   "from": 2,
+   "from": 1,
    "cam0": [
     384,
     660,
@@ -185,14 +147,14 @@
    ],
    "cam1": [
     384,
-    700,
+    690,
     1.12
    ],
    "shade": "top"
   },
   {
    "img": "images/01_patrol.jpg",
-   "from": 3,
+   "from": 2,
    "cam0": [
     384,
     688,
@@ -207,7 +169,7 @@
   },
   {
    "img": "images/02_strand.jpg",
-   "from": 5,
+   "from": 3,
    "cam0": [
     384,
     660,
@@ -222,7 +184,7 @@
   },
   {
    "img": "images/01_patrol.jpg",
-   "from": 6,
+   "from": 4,
    "cam0": [
     384,
     640,
@@ -237,7 +199,7 @@
   },
   {
    "img": "images/03_run.jpg",
-   "from": 7,
+   "from": 5,
    "cam0": [
     384,
     688,
@@ -252,7 +214,7 @@
   },
   {
    "img": "images/04_farm.jpg",
-   "from": 10,
+   "from": 8,
    "cam0": [
     384,
     688,
@@ -262,27 +224,12 @@
     384,
     688,
     1.1
-   ],
-   "shade": "top"
-  },
-  {
-   "img": "images/04_farm.jpg",
-   "from": 12,
-   "cam0": [
-    384,
-    688,
-    1.1
-   ],
-   "cam1": [
-    384,
-    688,
-    1.0
    ],
    "shade": "top"
   },
   {
    "img": "../../assets/places/lunar_land.jpg",
-   "from": 13,
+   "from": 10,
    "cam0": [
     384,
     688,

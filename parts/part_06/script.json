@@ -7,28 +7,21 @@
  "reel_number": 6,
  "chapter": 3,
  "byline": false,
- "notes": "Chapter 3 opening (plan row 3.1): Earth ships circle the city, the screens say they came to kill, the police search, Allen realizes they are looking for Aenor. Triple hook paid off by 'They're here for you.' Ends on Aenor turning her bracelet.",
+ "notes": "Chapter 3 opening (plan row 3.1). Desire hook (v2, 29 Nov): the whole city thinks Earth came to kill them, only one boy guessed the truth; open loop paid off by 'They're here for you' / 'They're here for me', then straight to the CTA.",
  "sentences": [
   {
    "part": "hook",
-   "text": "Earth ships filled the sky over the moon city.",
+   "text": "His whole city thought Earth had come to kill them.",
    "pause": 0.4,
    "y": 300,
-   "cap": "*Earth ships* filled the sky / over the moon city."
+   "cap": "His whole city thought / Earth had come / to **kill** them."
   },
   {
    "part": "hook",
-   "text": "Every screen said they came to kill.",
-   "pause": 0.5,
-   "y": 300,
-   "cap": "Every screen said / they came to **kill.**"
-  },
-  {
-   "part": "hook",
-   "text": "But Allen knew who they were really looking for.",
-   "pause": 0.7,
-   "y": 170,
-   "cap": "But *Allen* knew / who they were / **really** looking for."
+   "text": "Only one kid guessed who the ships were really looking for.",
+   "pause": 0.6,
+   "y": 280,
+   "cap": "Only *one kid* guessed / who the ships were / **really** looking for."
   },
   {
    "part": "story",
@@ -47,23 +40,16 @@
   {
    "part": "story",
    "text": "But the attack never came.",
-   "pause": 0.5,
+   "pause": 0.4,
    "y": 300,
    "cap": "But the attack / *never came.*"
   },
   {
    "part": "story",
-   "text": "Then the police came, checking every face.",
-   "pause": 0.4,
+   "text": "Instead, the police came, checking every face.",
+   "pause": 0.5,
    "y": 300,
-   "cap": "Then the police came, / checking **every face.**"
-  },
-  {
-   "part": "story",
-   "text": "They were looking for someone.",
-   "pause": 0.6,
-   "y": 300,
-   "cap": "They were looking / for *someone.*"
+   "cap": "Instead, the police came, / checking **every face.**"
   },
   {
    "part": "story",
@@ -78,7 +64,8 @@
    "pause": 0.6,
    "y": 200,
    "cap": "*They're here for you.*",
-   "style": "voice"
+   "style": "voice",
+   "hit": true
   },
   {
    "part": "story",
@@ -89,21 +76,14 @@
    "style": "voice"
   },
   {
-   "part": "story",
-   "text": "She turned the bracelet on her wrist, around and around.",
-   "pause": 0.9,
-   "y": 220,
-   "cap": "She turned the bracelet / on her wrist, / around and **around.**"
-  },
-  {
    "part": "cta",
    "text": "Follow for part seven.",
-   "pause": 1.4,
+   "pause": 0.6,
    "y": 1150,
    "cap": "**Follow** for part seven."
   }
  ],
- "caption": "Earth ships filled the sky. Every screen said they came to kill.\nChapter 3, part 1.\nWhat would you do if you were Allen?\nRead Chapter 3 free on Royal Road: royalroad.com/fiction/206987/longing\n#longingmoonstory #scifi #webnovel #animation #bookstagram",
+ "caption": "His whole city thought Earth had come to kill them. Only one kid guessed why the ships were really there.\nChapter 3, part 1.\nWhat would you do if you were Allen?\nRead Chapter 3 free on Royal Road: royalroad.com/fiction/206987/longing\n#longingmoonstory #scifi #webnovel #animation #bookstagram",
  "shots": [
   {
    "file": "images/01_rooftop.jpg",
@@ -143,42 +123,8 @@
    "shade": "top"
   },
   {
-   "img": "images/02_ships.jpg",
-   "from": 1,
-   "cam0": [
-    384,
-    640,
-    1.1
-   ],
-   "cam1": [
-    384,
-    600,
-    1.2
-   ],
-   "shade": "top",
-   "dim_from": 1,
-   "dim": 0.15
-  },
-  {
-   "img": "images/04_bracelet.jpg",
-   "from": 2,
-   "cam0": [
-    384,
-    620,
-    1.06
-   ],
-   "cam1": [
-    384,
-    660,
-    1.0
-   ],
-   "shade": "top",
-   "dim_from": 2,
-   "dim": 0.25
-  },
-  {
    "img": "images/01_rooftop.jpg",
-   "from": 3,
+   "from": 1,
    "cam0": [
     384,
     688,
@@ -193,6 +139,21 @@
   },
   {
    "img": "images/02_ships.jpg",
+   "from": 3,
+   "cam0": [
+    384,
+    640,
+    1.1
+   ],
+   "cam1": [
+    384,
+    600,
+    1.2
+   ],
+   "shade": "top"
+  },
+  {
+   "img": "images/03_police.jpg",
    "from": 4,
    "cam0": [
     384,
@@ -208,22 +169,7 @@
   },
   {
    "img": "images/03_police.jpg",
-   "from": 5,
-   "cam0": [
-    384,
-    688,
-    1.0
-   ],
-   "cam1": [
-    384,
-    640,
-    1.12
-   ],
-   "shade": "top"
-  },
-  {
-   "img": "images/03_police.jpg",
-   "from": 8,
+   "from": 6,
    "cam0": [
     384,
     640,
@@ -238,7 +184,7 @@
   },
   {
    "img": "images/04_bracelet.jpg",
-   "from": 9,
+   "from": 7,
    "cam0": [
     384,
     660,
@@ -253,7 +199,7 @@
   },
   {
    "img": "images/02_ships.jpg",
-   "from": 12,
+   "from": 9,
    "cam0": [
     384,
     640,

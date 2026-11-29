@@ -51,13 +51,23 @@ There is no scheduled prep task (removed 29 Nov 2026 at Wahib's request). Only t
 
 ## Writing a reel script
 
-Copy the shape of `parts/part_03/script.json`.
+Copy the shape of `parts/part_04/script.json` (the hook rules below changed on 29 Nov 2026).
 
-- About 30 seconds (25 to 40 is fine), 12 to 15 sentences.
-- Triple hook first, three short lines: context, lean, snapback. The hook must be true to what this reel shows
-  and must be paid off inside the reel.
+- 25 to 30 seconds (up to 35 for every 5th part), 9 to 12 sentences. Shorter keeps more people to the end.
+- Hook (rules from 29 Nov 2026, based on what the reels showed: about half of viewers swiped away in the
+  first 3 seconds and the average watch was 6 to 7 seconds):
+  1. Line 1 is a desire hook: an outcome people want (a friend, the truth, escape, being the one who knows)
+     tied to a relatable person ("a boy", "a scared boy and a fearless girl", "one kid"). Keep it broad:
+     no lore names (Lunar Land, Asara) in line 1. It must be true to the book.
+     It appears on screen at frame 0 as a moving title card (the renderer does this).
+  2. Line 2 opens a loop: one specific question or gap ("it began with one question...").
+  3. Keep people wanting the answer, and give it only at the very end. The answer is the last story line:
+     mark it `"hit": true`. Then the CTA right away (pause 0.6). Nothing after the payoff.
+- First picture on screen: the strongest one (a face, or the outcome promised in line 1), never an empty place.
+- Sound is automatic (original, made in pipeline/sfx.py): a soft space hum, a swoosh on every picture change,
+  an impact on frame 0, and a build-up plus impact on each `"hit": true` line. Use at most 2 hits per reel.
 - Then the story: Wahib's own lines from the chapter, trimmed, in order. Dialogue gets `"style": "voice"`.
-- The last sentence is the CTA, `"part": "cta"`: "Follow for part N." with N = this part's number + 1, in words.
+- The narrator says "boy" like "by" before some words; the word check catches it. Reword ("kid") or add "say".
 - Every 5th part (5, 10, 15, ...): before the CTA add "Chapter C is free to read. The link is in my bio."
   and set `"byline": true`. First check the bio link: `INSTAGRAM_GET_USER_INFO` (account instagram_true-cage,
   fields `website,biography`). If the bio has no Royal Road link yet, say
@@ -116,4 +126,10 @@ Copy the shape of `parts/part_03/script.json`.
    - `INSTAGRAM_GET_IG_MEDIA` on the new id: check the caption shows "#" (not "%23") and get the permalink.
 8. Update `state.json` (add the part to `posted`, `next_part` + 1) and set the script's `"status": "posted"`.
    Commit and push.
-9. Notify Wahib in one short message: "Part N is live: <permalink>". If anything failed, say what and stop.
+9. Stats: for every posted part, read INSTAGRAM_GET_IG_MEDIA_INSIGHTS (account instagram_true-cage; metrics views,
+   reach, likes, comments, saved, shares, ig_reels_avg_watch_time, reels_skip_rate) and write them to
+   `reports/stats.csv` (one row per part per day: date, part, views, reach, likes, comments, saves, shares,
+   avg_watch_s, skip_rate). Commit and push. How to read them (for the chat's reviews):
+   high skip rate (over 40%) = the first 3 seconds need work; low views but good engagement = packaging or hook;
+   good views but low engagement = not enough emotion; low on both = topic too narrow.
+10. Notify Wahib in one short message: "Part N is live: <permalink>". If anything failed, say what and stop.
