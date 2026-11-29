@@ -41,16 +41,15 @@ Part 1 = 1.1, Part 2 = 1.2 (plan's 1.3), Part 3 = 2.1, Part 4 = 2.2, Part 5 = 2.
 (Part P >= 3 is chapter `(P - 3) // 3 + 2`, row `(P - 3) % 3 + 1`).
 Posting days: Monday, Wednesday, Friday.
 
-## Prep run (any day)
+## Prep (done in Wahib's Longing chat, no schedule)
 
-The prep run checks every evening and only works when something is needed, so Wahib can give Chrome access on any day.
-- Scripts: "upcoming" parts are `next_part` and later. If fewer than 2 upcoming parts have a script.json, write the next 3.
-- Images: for every upcoming part with a script but no images in its folder and no `"flow_images_made"` date in its
-  script, make the images in Flow if the Chrome tools work, then set `"flow_images_made": "YYYY-MM-DD"` and push.
-- If there is nothing to do, end quietly with one short line. If images are needed but Chrome is not available,
-  only tell Wahib when that part posts within the next 2 days.
+Wahib comes to his Longing chat in Claude when he has time during the week. That chat writes the next
+scripts, makes the pictures in Flow with his Chrome, and sorts the pictures he uploads into the parts.
+There is no scheduled prep task (removed 29 Nov 2026 at Wahib's request). Only the posting run is scheduled.
+- Keep the upcoming parts (`next_part` and later) ready: script, pictures, and a test build checked by eye.
+- If a posting run finds the next part not ready, it posts nothing and tells Wahib.
 
-## Writing a reel script (prep run)
+## Writing a reel script
 
 Copy the shape of `parts/part_03/script.json`.
 
@@ -80,7 +79,7 @@ Copy the shape of `parts/part_03/script.json`.
 - `"status": "ready"`. Add an empty `parts/part_NN/images/.keep` so Wahib's upload link opens.
   Commit and push the scripts (no wav files; .gitignore skips them).
 
-## Making the images (prep run, needs Wahib's Chrome)
+## Making the images (needs Wahib's Chrome)
 
 1. In Chrome, open the Flow project. Use Image mode, 9:16. For each shot paste its prompt (with @Allen / @Aenor).
 2. Pick the best result per shot. Faces and suits must match the characters; no text in the image.
