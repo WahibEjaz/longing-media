@@ -5,7 +5,7 @@
   "Wednesday",
   "Friday"
  ],
- "next_part": 4,
+ "next_part": 5,
  "posted": [
   {
    "part": 1,
@@ -34,6 +34,15 @@
    "video": "reels/Longing_Part_03.mp4",
    "media_id": "18102411284437447",
    "permalink": "https://www.instagram.com/reel/DgP0uLXAjAR/"
+  },
+  {
+   "part": 4,
+   "chapter": 2,
+   "row": "2.2",
+   "date": "2026-11-30",
+   "video": "reels/Longing_Part_04.mp4",
+   "media_id": "18118740368078993",
+   "permalink": "https://www.instagram.com/reel/DgXjGYpo-az/"
   }
  ],
  "notes": "Part 1's caption shows %23 instead of #; Wahib is leaving it for now. Part 2 got the Royal Road link as a comment (its caption can't be edited by API). From Part 3 on, the link is in every caption."
