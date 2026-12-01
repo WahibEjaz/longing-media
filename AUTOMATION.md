@@ -53,7 +53,12 @@ There is no scheduled prep task (removed 29 Nov 2026 at Wahib's request). Only t
 
 Copy the shape of `parts/part_04/script.json` (the hook rules below changed on 29 Nov 2026).
 
-- 25 to 30 seconds (up to 35 for every 5th part), 9 to 12 sentences. Shorter keeps more people to the end.
+- 20 to 28 seconds (up to 32 for every 5th part), 8 to 11 sentences. Shorter keeps more people to the end.
+- Title card (rules from 1 Dec 2026, after Part 4 still lost 57% of viewers in the first 3 seconds):
+  sentence 0 is a short title of at most 6 words ("She never came back."). Give it its own block with
+  `"title_scale"` 130 to 160 and `y` about 300 to 360, so it is big and pops on frame 0.
+  The voice starts at 0.08 s. If make_reel says TOO WIDE, lower title_scale or split the line.
+  The desire hook below becomes sentence 1 or 2.
 - Hook (rules from 29 Nov 2026, based on what the reels showed: about half of viewers swiped away in the
   first 3 seconds and the average watch was 6 to 7 seconds):
   1. Line 1 is a desire hook: an outcome people want (a friend, the truth, escape, being the one who knows)
