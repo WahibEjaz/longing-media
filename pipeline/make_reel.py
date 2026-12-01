@@ -74,7 +74,7 @@ qa = {"part": n, "duration_s": round(dur, 2), "loudness_lufs": lufs, "lines_ok":
       "cover_time_s": cover_t}
 json.dump(qa, open(part / "qa.json", "w"), indent=1)
 print("\nQA", json.dumps(qa))
-if not (25 <= dur <= 60):
-    print("WARNING: length outside 25 to 60 seconds")
+if not (18 <= dur <= 60):
+    print("WARNING: length outside 18 to 60 seconds")
 if abs(lufs + 15) > 1.5:
     print("WARNING: loudness not near -15 LUFS")

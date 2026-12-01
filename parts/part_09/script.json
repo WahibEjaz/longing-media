@@ -43,7 +43,7 @@
    "text": "You keep staring at Asara like it owes you money.",
    "pause": 0.3,
    "y": 260,
-   "cap": "*You keep staring at Asara* / *like it owes you money.*",
+   "cap": "*You keep staring* / *at Asara* | *like it owes* / *you money.*",
    "style": "voice"
   },
   {
@@ -162,14 +162,14 @@
    "img": "images/03_flustered.jpg",
    "from": 6,
    "cam0": [
-    384,
-    700,
-    1.0
+    310,
+    720,
+    1.22
    ],
    "cam1": [
-    384,
-    700,
-    1.1
+    310,
+    730,
+    1.3
    ],
    "shade": "top"
   },
