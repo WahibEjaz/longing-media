@@ -1,0 +1,221 @@
+{
+ "voice": "af_bella",
+ "speed": 1.0,
+ "status": "ready",
+ "cta_rule": "Regular reels end with 'Follow for part N.' only. Every 5th reel (reel_number 5, 10, 15 ...) adds the free-to-read line and \"byline\": true.",
+ "byline": false,
+ "reel": "3.2",
+ "reel_number": 7,
+ "chapter": 3,
+ "notes": "Chapter 3 middle (plan row 3.2): escape through the back streets, the dusty suit, the plains, the goodbye at Asara. v3 rules: big short title first, open loop (will they get her out?), paid off by the promise 'We will.'",
+ "sentences": [
+  {
+   "part": "hook",
+   "text": "They had to get her out.",
+   "pause": 0.3,
+   "y": 330,
+   "cap": "They had to / get her **out.**",
+   "title_scale": 150
+  },
+  {
+   "part": "hook",
+   "text": "Through back streets, past police close enough to touch.",
+   "pause": 0.4,
+   "y": 300,
+   "cap": "Through back streets, / past police / close enough to *touch.*"
+  },
+  {
+   "part": "story",
+   "text": "In the dark, Aenor's hand found his and held on, hard.",
+   "pause": 0.4,
+   "y": 300,
+   "cap": "In the dark, *Aenor's* hand / found his and held on, / **hard.**"
+  },
+  {
+   "part": "story",
+   "text": "Her Earth suit was so clean it almost glowed.",
+   "pause": 0.3,
+   "y": 300,
+   "cap": "Her Earth suit was so clean / it almost *glowed.*"
+  },
+  {
+   "part": "story",
+   "text": "They'll see that from a mile away.",
+   "pause": 0.3,
+   "y": 260,
+   "cap": "*They'll see that* / *from a mile away.*",
+   "style": "voice"
+  },
+  {
+   "part": "story",
+   "text": "So she rubbed dust all over it.",
+   "pause": 0.4,
+   "y": 300,
+   "cap": "So she rubbed / **dust** all over it."
+  },
+  {
+   "part": "story",
+   "text": "Out on the plains, he forgot to be afraid.",
+   "pause": 0.4,
+   "y": 300,
+   "cap": "Out on the plains, / he forgot to be *afraid.*"
+  },
+  {
+   "part": "story",
+   "text": "Then the lights of her city rose ahead.",
+   "pause": 0.4,
+   "y": 300,
+   "cap": "Then the lights of her city / rose ahead."
+  },
+  {
+   "part": "story",
+   "text": "We'll meet again. Won't we?",
+   "pause": 0.5,
+   "y": 260,
+   "cap": "*We'll meet again.* | *Won't we?*",
+   "style": "voice"
+  },
+  {
+   "part": "story",
+   "text": "We will.",
+   "pause": 0.6,
+   "y": 300,
+   "cap": "*We will.*",
+   "style": "voice",
+   "big": true,
+   "hit": true
+  },
+  {
+   "part": "cta",
+   "text": "Follow for part eight.",
+   "pause": 0.6,
+   "y": 1150,
+   "cap": "**Follow** for part eight."
+  }
+ ],
+ "caption": "They had to get her out, through streets full of police.\nChapter 3, part 2.\nWould you have taken her home?\nRead Chapter 3 free on Royal Road: royalroad.com/fiction/206987/longing\n#longingmoonstory #scifi #webnovel #animation #bookstagram",
+ "shots": [
+  {
+   "file": "images/01_doorway.jpg",
+   "for": "They had to get her out / back streets / her hand found his",
+   "prompt": "Painted 2D animation style, clean line art, soft cinematic light, vertical 9:16 frame, no text or lettering in the image. Lunar Land in cool greys, blues and white under soft white street lamps. Asara and Earth in warm, bright colors. Space always black, with sharp stars and a large blue Earth. A narrow, dark Lunar Land back street at night. Inside Lunar Land's city shield, so nobody wears a space suit or helmet. @Allen, in plain grey and blue Lunar clothes, and @Aenor, disguised in a far too big grey work jacket and a cap, press themselves flat into a dark doorway, holding hands tightly, while two patrol officers in dark grey-blue uniforms walk past very close, lit by a soft white lamp. Tense and quiet. Leave the top third mostly dark night sky."
+  },
+  {
+   "file": "images/02_dust.jpg",
+   "for": "her Earth suit almost glowed / they'll see that / she rubbed dust on it",
+   "prompt": "Painted 2D animation style, clean line art, soft cinematic light, vertical 9:16 frame, no text or lettering in the image. Lunar Land in cool greys, blues and white under soft white street lamps. Asara and Earth in warm, bright colors. Space always black, with sharp stars and a large blue Earth. Inside a dim, dusty old shed at the edge of the city, broken crates. Inside Lunar Land's city shield, so nobody wears a space suit or helmet. @Aenor, in a far too big grey work jacket, kneels on the dusty floor and rubs a handful of grey dust over the front of her pale, very clean Earth space suit, which lies across her knees and almost glows in the dark. @Allen, in plain grey and blue Lunar clothes, holds his scuffed grey Lunar suit and watches. Leave the top third mostly dark."
+  },
+  {
+   "file": "images/03_goodbye.jpg",
+   "for": "We'll meet again. Won't we? / We will.",
+   "prompt": "Painted 2D animation style, clean line art, soft cinematic light, vertical 9:16 frame, no text or lettering in the image. Lunar Land in cool greys, blues and white under soft white street lamps. Asara and Earth in warm, bright colors. Space always black, with sharp stars and a large blue Earth. On the grey moon plains near Asara, whose tall curved glass towers glow in warm colors behind them, small craft drifting between them, black sky with sharp stars and a large blue Earth. Outside any city shield, so everyone wears a space suit and helmet. @Aenor, in her pale Earth suit smeared with grey dust and a clear helmet shield, smiles and waves back at @Allen as she walks toward the lights. @Allen stands still in his scuffed grey Lunar suit and slightly cloudy helmet shield. Leave the top third mostly sky."
+  }
+ ],
+ "scenes": [
+  {
+   "img": "images/01_doorway.jpg",
+   "from": 0,
+   "cam0": [
+    384,
+    660,
+    1.0
+   ],
+   "cam1": [
+    384,
+    680,
+    1.1
+   ],
+   "shade": "top"
+  },
+  {
+   "img": "images/01_doorway.jpg",
+   "from": 2,
+   "cam0": [
+    384,
+    700,
+    1.1
+   ],
+   "cam1": [
+    384,
+    740,
+    1.25
+   ],
+   "shade": "top"
+  },
+  {
+   "img": "images/02_dust.jpg",
+   "from": 3,
+   "cam0": [
+    384,
+    688,
+    1.0
+   ],
+   "cam1": [
+    384,
+    660,
+    1.12
+   ],
+   "shade": "top"
+  },
+  {
+   "img": "../part_03/images/01_bounding.jpg",
+   "from": 6,
+   "cam0": [
+    384,
+    688,
+    1.0
+   ],
+   "cam1": [
+    420,
+    660,
+    1.1
+   ],
+   "shade": "top"
+  },
+  {
+   "img": "../part_03/images/03_asara.jpg",
+   "from": 7,
+   "cam0": [
+    384,
+    688,
+    1.0
+   ],
+   "cam1": [
+    384,
+    640,
+    1.08
+   ],
+   "shade": "top"
+  },
+  {
+   "img": "images/03_goodbye.jpg",
+   "from": 8,
+   "cam0": [
+    384,
+    688,
+    1.0
+   ],
+   "cam1": [
+    384,
+    660,
+    1.12
+   ],
+   "shade": "top"
+  },
+  {
+   "img": "images/03_goodbye.jpg",
+   "from": 10,
+   "cam0": [
+    384,
+    660,
+    1.12
+   ],
+   "cam1": [
+    384,
+    688,
+    1.04
+   ],
+   "shade": "top"
+  }
+ ]
+}

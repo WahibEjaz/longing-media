@@ -28,7 +28,7 @@ def spoken(text):
 LANG = "en-gb" if voice.startswith("b") else "en-us"   # British voices need British phonemes
 data = json.load(open(script))
 sr = 24000
-lead_in = 0.25
+lead_in = 0.08   # voice starts almost at once (first 3 seconds matter most)
 chunks = [np.zeros(int(lead_in * sr), dtype=np.float32)]
 t = lead_in
 timing = []

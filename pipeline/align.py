@@ -16,7 +16,7 @@ audio, sr = sf.read(wav, dtype="float32")
 model = WhisperModel("small.en", device="cpu", compute_type="int8")
 
 NUM = {"1": "one", "2": "two", "3": "three", "4": "four", "5": "five", "6": "six", "7": "seven", "8": "eight",
-       "9": "nine", "10": "ten", "11": "eleven", "12": "twelve", "16": "sixteen", "450": "fourhundredfifty"}
+       "9": "nine", "10": "ten", "11": "eleven", "12": "twelve", "13": "thirteen", "14": "fourteen", "15": "fifteen", "16": "sixteen", "17": "seventeen", "18": "eighteen", "19": "nineteen", "20": "twenty", "450": "fourhundredfifty"}
 
 # Words that sound the same: Whisper may spell them either way, so they count as a match.
 SAME = {"too": "two", "to": "two", "blonde": "blond", "your": "you're", "board": "bored"}

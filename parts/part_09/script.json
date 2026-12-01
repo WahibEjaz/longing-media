@@ -1,0 +1,192 @@
+{
+ "voice": "af_bella",
+ "speed": 1.0,
+ "status": "ready",
+ "cta_rule": "Regular reels end with 'Follow for part N.' only. Every 5th reel (reel_number 5, 10, 15 ...) adds the free-to-read line and \"byline\": true.",
+ "byline": false,
+ "reel": "4.1",
+ "reel_number": 9,
+ "chapter": 4,
+ "notes": "Chapter 4 opening (plan row 4.1): fifteen days of waiting, Mason notices ('Is it a girl?'), Allen never tells him. First appearance of Mason (no Flow character yet; looks from the Look book). v3 rules.",
+ "sentences": [
+  {
+   "part": "hook",
+   "text": "She never came back.",
+   "pause": 0.3,
+   "y": 330,
+   "cap": "She never / came **back.**",
+   "title_scale": 160
+  },
+  {
+   "part": "hook",
+   "text": "Every evening, he waited at the same spot on the plains.",
+   "pause": 0.3,
+   "y": 300,
+   "cap": "Every evening, he waited / at the same spot / on the plains."
+  },
+  {
+   "part": "story",
+   "text": "Fifteen days went by.",
+   "pause": 0.4,
+   "y": 300,
+   "cap": "*Fifteen days* went by."
+  },
+  {
+   "part": "story",
+   "text": "His best friend said he'd been strange all week.",
+   "pause": 0.3,
+   "y": 300,
+   "cap": "His best friend said / he'd been *strange* all week."
+  },
+  {
+   "part": "story",
+   "text": "You keep staring at Asara like it owes you money.",
+   "pause": 0.3,
+   "y": 260,
+   "cap": "*You keep staring at Asara* / *like it owes you money.*",
+   "style": "voice"
+  },
+  {
+   "part": "story",
+   "text": "Is it a girl?",
+   "pause": 0.4,
+   "y": 260,
+   "cap": "*Is it a girl?*",
+   "style": "voice",
+   "big": true,
+   "hit": true
+  },
+  {
+   "part": "story",
+   "text": "It's not a girl.",
+   "pause": 0.4,
+   "y": 260,
+   "cap": "*It's not a girl.*",
+   "style": "voice"
+  },
+  {
+   "part": "story",
+   "text": "But he never told Mason about her. Not yet.",
+   "pause": 0.6,
+   "y": 300,
+   "cap": "But he never told *Mason* / about her. | **Not yet.**"
+  },
+  {
+   "part": "cta",
+   "text": "Follow for part ten.",
+   "pause": 0.6,
+   "y": 1150,
+   "cap": "**Follow** for part ten."
+  }
+ ],
+ "caption": "She never came back. He waited at the same spot for fifteen days.\nChapter 4, part 1.\nHow long would you have waited?\nRead Chapter 4 free on Royal Road: royalroad.com/fiction/206987/longing\n#longingmoonstory #scifi #webnovel #animation #bookstagram",
+ "shots": [
+  {
+   "file": "images/01_waiting.jpg",
+   "for": "She never came back / he waited every evening / fifteen days",
+   "prompt": "Painted 2D animation style, clean line art, soft cinematic light, vertical 9:16 frame, no text or lettering in the image. Lunar Land in cool greys, blues and white under soft white street lamps. Asara and Earth in warm, bright colors. Space always black, with sharp stars and a large blue Earth. Out on the empty grey moon plains at dusk, every rock throwing a long black shadow, a flat rock half buried in the dust, a line of short boundary markers. Outside any city shield, so everyone wears a space suit and helmet. @Allen, in his scuffed grey Lunar suit and slightly cloudy helmet shield, stands alone by the flat rock looking toward the distant warm lights of Asara on the horizon, waiting. Black sky with sharp stars, large blue Earth. A small lonely figure with lots of empty space, top third empty sky."
+  },
+  {
+   "file": "images/02_steps.jpg",
+   "for": "his best friend said he'd been strange / staring at Asara / is it a girl?",
+   "prompt": "Painted 2D animation style, clean line art, soft cinematic light, vertical 9:16 frame, no text or lettering in the image. Lunar Land in cool greys, blues and white under soft white street lamps. Asara and Earth in warm, bright colors. Space always black, with sharp stars and a large blue Earth. Stone steps beside big water tanks in Lunar Land at night, soft white lamp light. Inside Lunar Land's city shield, so nobody wears a space suit or helmet. @Allen, in plain grey and blue Lunar clothes, sits on the steps staring far away, not listening. Beside him sits Mason, a boy a head shorter than Allen with curly brown hair that never stays flat and a wide grin, talking excitedly with his hands. A huge blue Earth in the black sky. Leave the top third mostly sky."
+  },
+  {
+   "file": "images/03_flustered.jpg",
+   "for": "It's not a girl / he never told Mason",
+   "prompt": "Painted 2D animation style, clean line art, soft cinematic light, vertical 9:16 frame, no text or lettering in the image. Lunar Land in cool greys, blues and white under soft white street lamps. Asara and Earth in warm, bright colors. Space always black, with sharp stars and a large blue Earth. On stone steps by water tanks in Lunar Land at night, soft lamp light. Inside Lunar Land's city shield, so nobody wears a space suit or helmet. @Allen, in plain grey and blue Lunar clothes, nearly falls off the step in surprise, flustered and blushing, waving his hands to say no. His face in the lower half of the frame, dark space above."
+  }
+ ],
+ "scenes": [
+  {
+   "img": "images/01_waiting.jpg",
+   "from": 0,
+   "cam0": [
+    384,
+    688,
+    1.0
+   ],
+   "cam1": [
+    384,
+    700,
+    1.1
+   ],
+   "shade": "top"
+  },
+  {
+   "img": "images/01_waiting.jpg",
+   "from": 2,
+   "cam0": [
+    384,
+    700,
+    1.1
+   ],
+   "cam1": [
+    384,
+    720,
+    1.22
+   ],
+   "shade": "top"
+  },
+  {
+   "img": "images/02_steps.jpg",
+   "from": 3,
+   "cam0": [
+    384,
+    688,
+    1.0
+   ],
+   "cam1": [
+    384,
+    660,
+    1.1
+   ],
+   "shade": "top"
+  },
+  {
+   "img": "images/02_steps.jpg",
+   "from": 5,
+   "cam0": [
+    460,
+    700,
+    1.25
+   ],
+   "cam1": [
+    480,
+    700,
+    1.35
+   ],
+   "shade": "top"
+  },
+  {
+   "img": "images/03_flustered.jpg",
+   "from": 6,
+   "cam0": [
+    384,
+    700,
+    1.0
+   ],
+   "cam1": [
+    384,
+    700,
+    1.1
+   ],
+   "shade": "top"
+  },
+  {
+   "img": "images/01_waiting.jpg",
+   "from": 8,
+   "cam0": [
+    384,
+    700,
+    1.1
+   ],
+   "cam1": [
+    384,
+    688,
+    1.0
+   ],
+   "shade": "top"
+  }
+ ]
+}

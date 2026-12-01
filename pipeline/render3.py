@@ -210,7 +210,8 @@ for bi, b in enumerate(blocks):
     else:
         end = DUR
     if bi == 0:                                            # title card: whole first line at frame 0, popping in
-        pop = "\\fscx118\\fscy118\\t(0,260,\\fscx100\\fscy100)"
+        sc_ = int(SC[0].get("title_scale", 100))              # big, short first line = the scroll-stopper
+        pop = f"\\fscx{int(sc_*1.18)}\\fscy{int(sc_*1.18)}\\t(0,260,\\fscx{sc_}\\fscy{sc_})"
         out_lines = [" ".join("{\\r" + STY[t["st"]] + pop + "}" + t["w"].replace("{", "").replace("}", "") for t in line)
                      for line in b["lines"]]
         events.append(f"Dialogue: 0,{ts(0)},{ts(end)},Base,,0,0,0,,{{\\an8\\pos(540,{b['y']})\\fad(0,0)}}" + "\\N".join(out_lines))
@@ -250,8 +251,8 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """ + "\n".join(events) + "\n"
 ASS_PATH = OUT.replace(".mp4", ".ass")
 open(ASS_PATH, "w").write(ass)
-for b in blocks:
-    widest = max(line_width(l) for l in b["lines"])
+for bi_, b in enumerate(blocks):
+    widest = max(line_width(l) for l in b["lines"]) * (SC[0].get("title_scale", 100) / 100 if bi_ == 0 else 1)
     flag = "  <-- TOO WIDE" if widest > 1000 else ""
     print(b["y"], f"{widest:4.0f}px", " / ".join(" ".join(t["w"] for t in l) for l in b["lines"]), flag)
 for sc in scenes:

@@ -1,0 +1,208 @@
+{
+ "voice": "af_bella",
+ "speed": 1.0,
+ "status": "ready",
+ "cta_rule": "Regular reels end with 'Follow for part N.' only. Every 5th reel (reel_number 5, 10, 15 ...) adds the free-to-read line and \"byline\": true.",
+ "byline": false,
+ "reel": "3.3",
+ "reel_number": 8,
+ "chapter": 3,
+ "notes": "Chapter 3 end (plan row 3.3): the search and the lie on the screens, the truth (Earth came for one girl), Allen alone with shaking hands. v3: big title, open loop on the lie, paid off by 'He had never felt so alive.'",
+ "sentences": [
+  {
+   "part": "hook",
+   "text": "The night he broke every rule.",
+   "pause": 0.3,
+   "y": 330,
+   "cap": "The night he broke / every **rule.**",
+   "title_scale": 140
+  },
+  {
+   "part": "hook",
+   "text": "The police searched every house in the city.",
+   "pause": 0.3,
+   "y": 300,
+   "cap": "The police searched / *every house* in the city."
+  },
+  {
+   "part": "story",
+   "text": "The screens said Earth people might be hiding inside.",
+   "pause": 0.4,
+   "y": 300,
+   "cap": "The screens said / Earth people might be / hiding inside."
+  },
+  {
+   "part": "story",
+   "text": "It was a lie.",
+   "pause": 0.5,
+   "y": 300,
+   "cap": "It was a **lie.**",
+   "hit": true
+  },
+  {
+   "part": "story",
+   "text": "Earth had come for one girl.",
+   "pause": 0.3,
+   "y": 300,
+   "cap": "Earth had come / for *one girl.*"
+  },
+  {
+   "part": "story",
+   "text": "The girl Allen had hidden in his city.",
+   "pause": 0.5,
+   "y": 300,
+   "cap": "The girl *Allen* had hidden / in his city."
+  },
+  {
+   "part": "story",
+   "text": "Alone in his room, his hands finally started shaking.",
+   "pause": 0.4,
+   "y": 300,
+   "cap": "Alone in his room, / his hands finally / started **shaking.**"
+  },
+  {
+   "part": "story",
+   "text": "He had never felt so frightened.",
+   "pause": 0.3,
+   "y": 300,
+   "cap": "He had never felt / so *frightened.*"
+  },
+  {
+   "part": "story",
+   "text": "He had never felt so alive.",
+   "pause": 0.6,
+   "y": 300,
+   "cap": "He had never felt / so **alive.**",
+   "hit": true
+  },
+  {
+   "part": "cta",
+   "text": "Follow for part nine.",
+   "pause": 0.6,
+   "y": 1150,
+   "cap": "**Follow** for part nine."
+  }
+ ],
+ "caption": "The night he broke every rule, his whole city was told a lie.\nChapter 3, part 3.\nHave you ever felt scared and alive at the same time?\nRead Chapter 3 free on Royal Road: royalroad.com/fiction/206987/longing\n#longingmoonstory #scifi #webnovel #animation #bookstagram",
+ "shots": [
+  {
+   "file": "images/01_room.jpg",
+   "for": "The night he broke every rule / his hands started shaking / never felt so frightened",
+   "prompt": "Painted 2D animation style, clean line art, soft cinematic light, vertical 9:16 frame, no text or lettering in the image. Lunar Land in cool greys, blues and white under soft white street lamps. Asara and Earth in warm, bright colors. Space always black, with sharp stars and a large blue Earth. A small, dark bedroom in Lunar Land at night, lit only by blue Earthlight through the window. Inside Lunar Land's city shield, so nobody wears a space suit or helmet. @Allen, in plain grey and blue Lunar clothes, sits on the edge of his bed, staring at his shaking hands, frightened but with a strange spark in his eyes. A huge blue Earth outside the window. His face in the lower half of the frame, dark space above."
+  },
+  {
+   "file": "images/02_search.jpg",
+   "for": "police searched every house / the screens said Earth people might be hiding",
+   "prompt": "Painted 2D animation style, clean line art, soft cinematic light, vertical 9:16 frame, no text or lettering in the image. Lunar Land in cool greys, blues and white under soft white street lamps. Asara and Earth in warm, bright colors. Space always black, with sharp stars and a large blue Earth. A Lunar Land street at night under soft white lamps. Inside Lunar Land's city shield, so nobody wears a space suit or helmet. Patrol officers in plain dark grey-blue uniforms knock on house doors. Worried people stand in their doorways in nightclothes, talking in low voices. A glowing screen on the street corner shows only a plain warning symbol, no words. A huge blue Earth in the black sky. Leave the top third mostly sky."
+  }
+ ],
+ "scenes": [
+  {
+   "img": "images/01_room.jpg",
+   "from": 0,
+   "cam0": [
+    384,
+    700,
+    1.0
+   ],
+   "cam1": [
+    384,
+    720,
+    1.1
+   ],
+   "shade": "top"
+  },
+  {
+   "img": "images/02_search.jpg",
+   "from": 1,
+   "cam0": [
+    384,
+    688,
+    1.0
+   ],
+   "cam1": [
+    384,
+    640,
+    1.12
+   ],
+   "shade": "top"
+  },
+  {
+   "img": "../part_06/images/02_ships.jpg",
+   "from": 3,
+   "cam0": [
+    384,
+    640,
+    1.0
+   ],
+   "cam1": [
+    384,
+    600,
+    1.1
+   ],
+   "shade": "top",
+   "dim_from": 3,
+   "dim": 0.2
+  },
+  {
+   "img": "../part_05/images/02_strand.jpg",
+   "from": 4,
+   "cam0": [
+    384,
+    660,
+    1.0
+   ],
+   "cam1": [
+    384,
+    690,
+    1.1
+   ],
+   "shade": "top"
+  },
+  {
+   "img": "images/01_room.jpg",
+   "from": 6,
+   "cam0": [
+    384,
+    720,
+    1.05
+   ],
+   "cam1": [
+    384,
+    740,
+    1.2
+   ],
+   "shade": "top"
+  },
+  {
+   "img": "../part_05/images/04_farm.jpg",
+   "from": 8,
+   "cam0": [
+    384,
+    688,
+    1.0
+   ],
+   "cam1": [
+    384,
+    688,
+    1.08
+   ],
+   "shade": "top"
+  },
+  {
+   "img": "images/01_room.jpg",
+   "from": 9,
+   "cam0": [
+    384,
+    720,
+    1.1
+   ],
+   "cam1": [
+    384,
+    700,
+    1.0
+   ],
+   "shade": "top"
+  }
+ ]
+}

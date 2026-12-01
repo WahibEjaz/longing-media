@@ -7,21 +7,22 @@
  "reel_number": 5,
  "chapter": 2,
  "byline": true,
- "notes": "Chapter 2 end (plan row 2.3). Desire hook (v2, 29 Nov): the night a scared boy and a fearless girl became friends, open loop on 'one strand of hair', paid off at the end by her line. 5th reel: free-to-read line + byline; the bio has no link yet, so it points to the caption.",
+ "notes": "Chapter 2 end (plan row 2.3). v3 (1 Dec): first line is a big 6-word title ('She wasn't supposed to be here.') to cut the 3-second skip rate; open loop (one strand of hair almost gave her away) paid off by her line at the end. 5th reel: free-to-read line + byline (bio has no link, so it points to the caption).",
  "sentences": [
   {
    "part": "hook",
-   "text": "This is the night a scared boy and a fearless girl became friends.",
-   "pause": 0.4,
-   "y": 240,
-   "cap": "This is the night / a scared boy / and a fearless girl / became **friends.**"
+   "text": "She wasn't supposed to be here.",
+   "pause": 0.3,
+   "y": 330,
+   "cap": "She wasn't supposed / to be **here.**",
+   "title_scale": 132
   },
   {
    "part": "hook",
-   "text": "And it started with one strand of hair.",
-   "pause": 0.6,
+   "text": "And one strand of hair almost gave her away.",
+   "pause": 0.5,
    "y": 300,
-   "cap": "And it started / with *one strand of hair.*"
+   "cap": "And *one strand of hair* / almost gave her away."
   },
   {
    "part": "story",
@@ -32,15 +33,8 @@
   },
   {
    "part": "story",
-   "text": "One blond strand had slipped out of her cap.",
-   "pause": 0.4,
-   "y": 250,
-   "cap": "One **blond strand** / had slipped out of her cap."
-  },
-  {
-   "part": "story",
    "text": "You two. Wait a moment.",
-   "pause": 0.5,
+   "pause": 0.4,
    "y": 260,
    "cap": "*You two.* / *Wait a moment.*",
    "style": "voice"
@@ -70,7 +64,7 @@
   {
    "part": "story",
    "text": "They hid between the farm rows until the footsteps left.",
-   "pause": 0.5,
+   "pause": 0.4,
    "y": 300,
    "cap": "They hid between / the farm rows / until the footsteps left."
   },
@@ -98,7 +92,7 @@
    "cap": "**Follow** for part six."
   }
  ],
- "caption": "This is the night a scared boy and a fearless girl became friends.\nChapter 2, part 3.\nWould you have run too?\nRead Chapter 2 free on Royal Road: royalroad.com/fiction/206987/longing\n#longingmoonstory #scifi #webnovel #animation #bookstagram",
+ "caption": "She wasn't supposed to be here. One strand of hair almost gave her away.\nChapter 2, part 3.\nWould you have run too?\nRead Chapter 2 free on Royal Road: royalroad.com/fiction/206987/longing\n#longingmoonstory #scifi #webnovel #animation #bookstagram",
  "shots": [
   {
    "file": "images/01_patrol.jpg",
@@ -123,32 +117,17 @@
  ],
  "scenes": [
   {
-   "img": "images/04_farm.jpg",
+   "img": "images/02_strand.jpg",
    "from": 0,
    "cam0": [
     384,
-    700,
+    660,
     1.0
    ],
    "cam1": [
     384,
-    700,
-    1.1
-   ],
-   "shade": "top"
-  },
-  {
-   "img": "images/02_strand.jpg",
-   "from": 1,
-   "cam0": [
-    384,
-    660,
-    1.04
-   ],
-   "cam1": [
-    384,
     690,
-    1.12
+    1.1
    ],
    "shade": "top"
   },
@@ -168,23 +147,8 @@
    "shade": "top"
   },
   {
-   "img": "images/02_strand.jpg",
-   "from": 3,
-   "cam0": [
-    384,
-    660,
-    1.0
-   ],
-   "cam1": [
-    384,
-    680,
-    1.06
-   ],
-   "shade": "top"
-  },
-  {
    "img": "images/01_patrol.jpg",
-   "from": 4,
+   "from": 3,
    "cam0": [
     384,
     640,
@@ -199,7 +163,7 @@
   },
   {
    "img": "images/03_run.jpg",
-   "from": 5,
+   "from": 4,
    "cam0": [
     384,
     688,
@@ -214,7 +178,7 @@
   },
   {
    "img": "images/04_farm.jpg",
-   "from": 8,
+   "from": 7,
    "cam0": [
     384,
     688,
@@ -229,7 +193,7 @@
   },
   {
    "img": "../../assets/places/lunar_land.jpg",
-   "from": 10,
+   "from": 9,
    "cam0": [
     384,
     688,

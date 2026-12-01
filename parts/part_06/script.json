@@ -7,61 +7,55 @@
  "reel_number": 6,
  "chapter": 3,
  "byline": false,
- "notes": "Chapter 3 opening (plan row 3.1). Desire hook (v2, 29 Nov): the whole city thinks Earth came to kill them, only one boy guessed the truth; open loop paid off by 'They're here for you' / 'They're here for me', then straight to the CTA.",
+ "notes": "Chapter 3 opening (plan row 3.1). v3 (1 Dec): big 5-word title first ('The sky filled with ships.'), everyone thought Earth came to kill them, only one kid guessed the truth; paid off by 'They're here for you' / 'They're here for me'.",
  "sentences": [
   {
    "part": "hook",
-   "text": "His whole city thought Earth had come to kill them.",
-   "pause": 0.4,
+   "text": "The sky filled with ships.",
+   "pause": 0.3,
+   "y": 330,
+   "cap": "The sky filled / with **ships.**",
+   "title_scale": 155
+  },
+  {
+   "part": "hook",
+   "text": "Everyone thought Earth had come to kill them.",
+   "pause": 0.3,
    "y": 300,
-   "cap": "His whole city thought / Earth had come / to **kill** them."
+   "cap": "Everyone thought Earth / had come to **kill** them."
   },
   {
    "part": "hook",
    "text": "Only one kid guessed who the ships were really looking for.",
-   "pause": 0.6,
+   "pause": 0.5,
    "y": 280,
    "cap": "Only *one kid* guessed / who the ships were / **really** looking for."
   },
   {
    "part": "story",
-   "text": "They were on a rooftop when the first ship appeared.",
-   "pause": 0.3,
-   "y": 300,
-   "cap": "They were on a rooftop / when the first ship / *appeared.*"
-  },
-  {
-   "part": "story",
-   "text": "Then another. Then more than he could count.",
-   "pause": 0.5,
-   "y": 300,
-   "cap": "Then another. | Then more / than he could **count.**"
-  },
-  {
-   "part": "story",
    "text": "But the attack never came.",
-   "pause": 0.4,
+   "pause": 0.3,
    "y": 300,
    "cap": "But the attack / *never came.*"
   },
   {
    "part": "story",
    "text": "Instead, the police came, checking every face.",
-   "pause": 0.5,
+   "pause": 0.4,
    "y": 300,
    "cap": "Instead, the police came, / checking **every face.**"
   },
   {
    "part": "story",
    "text": "Slowly, Allen looked at Aenor.",
-   "pause": 0.5,
+   "pause": 0.4,
    "y": 300,
    "cap": "Slowly, *Allen* / looked at *Aenor.*"
   },
   {
    "part": "story",
    "text": "They're here for you.",
-   "pause": 0.6,
+   "pause": 0.5,
    "y": 200,
    "cap": "*They're here for you.*",
    "style": "voice",
@@ -83,7 +77,7 @@
    "cap": "**Follow** for part seven."
   }
  ],
- "caption": "His whole city thought Earth had come to kill them. Only one kid guessed why the ships were really there.\nChapter 3, part 1.\nWhat would you do if you were Allen?\nRead Chapter 3 free on Royal Road: royalroad.com/fiction/206987/longing\n#longingmoonstory #scifi #webnovel #animation #bookstagram",
+ "caption": "The sky filled with ships. Everyone thought Earth had come to kill them.\nChapter 3, part 1.\nWhat would you do if you were Allen?\nRead Chapter 3 free on Royal Road: royalroad.com/fiction/206987/longing\n#longingmoonstory #scifi #webnovel #animation #bookstagram",
  "shots": [
   {
    "file": "images/01_rooftop.jpg",
@@ -112,19 +106,19 @@
    "from": 0,
    "cam0": [
     384,
-    688,
+    640,
     1.0
    ],
    "cam1": [
     384,
-    640,
-    1.1
+    600,
+    1.12
    ],
    "shade": "top"
   },
   {
    "img": "images/01_rooftop.jpg",
-   "from": 1,
+   "from": 2,
    "cam0": [
     384,
     688,
@@ -138,23 +132,8 @@
    "shade": "top"
   },
   {
-   "img": "images/02_ships.jpg",
-   "from": 3,
-   "cam0": [
-    384,
-    640,
-    1.1
-   ],
-   "cam1": [
-    384,
-    600,
-    1.2
-   ],
-   "shade": "top"
-  },
-  {
    "img": "images/03_police.jpg",
-   "from": 4,
+   "from": 3,
    "cam0": [
     384,
     688,
@@ -169,7 +148,7 @@
   },
   {
    "img": "images/03_police.jpg",
-   "from": 6,
+   "from": 5,
    "cam0": [
     384,
     640,
@@ -184,7 +163,7 @@
   },
   {
    "img": "images/04_bracelet.jpg",
-   "from": 7,
+   "from": 6,
    "cam0": [
     384,
     660,
@@ -199,7 +178,7 @@
   },
   {
    "img": "images/02_ships.jpg",
-   "from": 9,
+   "from": 8,
    "cam0": [
     384,
     640,
