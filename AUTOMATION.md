@@ -97,7 +97,8 @@ Copy the shape of `parts/part_04/script.json` (the hook rules below changed on 2
 ## Making the images (needs Wahib's Chrome)
 
 1. In Chrome, open the Flow project. Use Image mode, 9:16. For each shot paste its prompt (with @Allen / @Aenor).
-2. Pick the best result per shot. Faces and suits must match the characters; no text in the image.3. Flow images can't be fetched from outside his signed-in browser, so Wahib moves them: he downloads the
+2. Pick the best result per shot. Faces and suits must match the characters; no text in the image.
+3. Flow images can't be fetched from outside his signed-in browser, so Wahib moves them: he downloads the
    new Favorites and uploads them in his Longing chat in Claude (claude.ai Project "Hobby's"). That chat
    matches each picture to its part and shot by looking, and pushes them to `parts/part_NN/images/`.
    Send him one message listing, per part, which pictures belong to it. (Fallback if he prefers:
