@@ -128,7 +128,8 @@
  "video_shot": {
   "file": "clips/01_open.mp4",
   "from_image": "images/01_laughing.jpg",
-  "prompt": "Animate this painted 2D frame gently. The girl in the pale space suit laughs and gives a small wave, her blond hair shining softly inside her clear helmet; fine moon dust drifts around her boots; stars twinkle; the large blue Earth hangs still; the camera pushes in very slowly. Keep the painted 2D animation style, the same face and suit, no text, no new characters, no sound needed."
+  "prompt": "Animate this painted 2D frame gently. The girl in the pale space suit laughs and gives a small wave, her blond hair shining softly inside her clear helmet; fine moon dust drifts around her boots; stars twinkle; the large blue Earth hangs still; the camera pushes in very slowly. Keep the painted 2D animation style, the same face and suit, no text, no new characters, no sound needed.",
+  "made": "2026-12-09 (Veo 3.1 Lite, 9:16, 8 s, 10 credits; Flow title \"Girl in spacesuit waving\")"
  },
  "scenes": [
   {
@@ -222,5 +223,6 @@
    ],
    "shade": "bottom"
   }
- ]
+ ],
+ "flow_images_made": "2026-12-09"
 }

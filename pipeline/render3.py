@@ -74,6 +74,11 @@ for i, sc in enumerate(scenes):
     sc["end"] = scenes[i + 1]["start"] if i + 1 < len(scenes) else DUR
     if "dim_from" in sc:
         sc["dim_t"] = S[sc["dim_from"]]["start"] - 0.2
+    if "video" in sc and not os.path.exists(os.path.join(ROOT, sc["video"])):
+        print(f"note: {sc['video']} not found, using the still {sc.get('img')} instead")
+        sc.pop("video")
+        if sc.get("img") and sc["img"] not in IMGS:
+            IMGS[sc["img"]] = load_img(os.path.join(ROOT, sc["img"]))
     if "video" in sc:                                       # a moving shot: {"video": path, "v_start": s, "v_speed": 1}
         speed = sc.get("v_speed", 1.0)
         CLIPS[i] = load_clip(os.path.join(ROOT, sc["video"]), sc.get("v_start", 0.0),
