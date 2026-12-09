@@ -1,0 +1,226 @@
+{
+ "voice": "af_bella",
+ "speed": 1.0,
+ "status": "ready",
+ "cta_rule": "Regular reels end with 'Follow for part N.' only. Every 5th reel (reel_number 5, 10, 15 ...) adds the free-to-read line and \"byline\": true.",
+ "reel": "4.2",
+ "reel_number": 10,
+ "chapter": 4,
+ "byline": true,
+ "notes": "Plan row 4.2: day sixteen, Aenor is back at the spot, laughing; the tent; chocolate. Open loop (she brought him something from Earth) paid off by 'Earth might not be so bad.' 5th reel: free-to-read line + byline. TEST (9 Dec, Wahib OK'd video credits): the opening is a moving Flow video shot made from images/01_laughing.jpg (clips/01_open.mp4); if the clip is missing, use the still.",
+ "sentences": [
+  {
+   "part": "hook",
+   "text": "She came back.",
+   "pause": 0.3,
+   "y": 330,
+   "cap": "She came **back.**",
+   "title_scale": 160
+  },
+  {
+   "part": "hook",
+   "text": "And she brought him something from Earth.",
+   "pause": 0.45,
+   "y": 300,
+   "cap": "And she brought him / *something from Earth.*"
+  },
+  {
+   "part": "story",
+   "text": "On day sixteen, she was standing in the dust, laughing.",
+   "pause": 0.35,
+   "y": 300,
+   "cap": "On *day sixteen,* / she was standing in the dust, | **laughing.**"
+  },
+  {
+   "part": "story",
+   "text": "We never actually planned when to meet.",
+   "pause": 0.35,
+   "y": 260,
+   "cap": "*We never actually planned* / *when to meet.*",
+   "style": "voice"
+  },
+  {
+   "part": "story",
+   "text": "I came back four times!",
+   "pause": 0.25,
+   "y": 260,
+   "cap": "*I came back* / *four times!*",
+   "style": "voice"
+  },
+  {
+   "part": "story",
+   "text": "I came back fifteen times.",
+   "pause": 0.45,
+   "y": 260,
+   "cap": "*I came back* / *fifteen times.*",
+   "style": "voice"
+  },
+  {
+   "part": "story",
+   "text": "Then a tiny frame unfolded into a clear tent around them.",
+   "pause": 0.35,
+   "y": 300,
+   "cap": "Then a tiny frame unfolded / into a *clear tent* around them."
+  },
+  {
+   "part": "story",
+   "text": "He took off his shield. The air was clean and cool.",
+   "pause": 0.45,
+   "y": 300,
+   "cap": "He took off his shield. | The air was / *clean and cool.*"
+  },
+  {
+   "part": "story",
+   "text": "It's chocolate. Just eat it.",
+   "pause": 0.6,
+   "y": 260,
+   "cap": "*It's chocolate.* / *Just eat it.*",
+   "style": "voice"
+  },
+  {
+   "part": "story",
+   "text": "Earth might not be so bad.",
+   "pause": 0.6,
+   "y": 280,
+   "cap": "*Earth might not* / *be so bad.*",
+   "style": "voice",
+   "hit": true,
+   "big": true
+  },
+  {
+   "part": "cta",
+   "text": "Chapter four is free to read on Royal Road. The link is in the caption.",
+   "pause": 0.5,
+   "y": 1150,
+   "cap": "*Chapter four* is free to read / on **Royal Road.** | The link is / in the caption."
+  },
+  {
+   "part": "cta",
+   "text": "Follow for part eleven.",
+   "pause": 0.6,
+   "y": 1150,
+   "cap": "**Follow** for part eleven."
+  }
+ ],
+ "caption": "She came back. And she brought him something from Earth.\nChapter 4, part 2.\nWhat would you bring someone who has never left the moon?\nRead Chapter 4 free on Royal Road: royalroad.com/fiction/206987/longing\n#longingmoonstory #scifi #webnovel #animation #bookstagram",
+ "shots": [
+  {
+   "file": "images/01_laughing.jpg",
+   "for": "title / day sixteen, she was standing in the dust, laughing (also the start frame of the video shot)",
+   "prompt": "Painted 2D animation style, clean line art, soft cinematic light, vertical 9:16 frame, no text or lettering in the image. Lunar Land in cool greys, blues and white under soft white street lamps. Asara and Earth in warm, bright colors. Space always black, with sharp stars and a large blue Earth. Out on the empty grey moon plains at night beside a flat rock half buried in the dust, a line of short boundary markers, the warm lights of Asara far away on the horizon. Outside any city shield, so everyone wears a space suit and helmet. @Aenor, in her smooth pale Earth suit with a helmet shield so clear you can barely see it, stands in the dust laughing brightly, looking straight toward the viewer, one hand raised in a small wave. Her face and shoulders in the lower half of the frame, black starry sky and a large blue Earth above."
+  },
+  {
+   "file": "images/02_tent.jpg",
+   "for": "a tiny frame unfolded into a clear tent",
+   "prompt": "Painted 2D animation style, clean line art, soft cinematic light, vertical 9:16 frame, no text or lettering in the image. Lunar Land in cool greys, blues and white under soft white street lamps. Asara and Earth in warm, bright colors. Space always black, with sharp stars and a large blue Earth. Out on the grey moon plains at night. Outside any city shield, so everyone wears a space suit and helmet. A small folded frame no bigger than a book, set in the dust, is unfolding into a clear, glassy tent as wide as a room, its thin walls rising and spreading in a shimmer around @Aenor, kneeling beside it in her smooth pale Earth suit, and @Allen, standing in his scuffed grey Lunar suit with a slightly cloudy helmet shield, staring up in wonder. The stars show straight through the tent walls. A large blue Earth above. Leave the top third mostly sky."
+  },
+  {
+   "file": "images/03_chocolate.jpg",
+   "for": "he took off his shield / it's chocolate, just eat it",
+   "prompt": "Painted 2D animation style, clean line art, soft cinematic light, vertical 9:16 frame, no text or lettering in the image. Lunar Land in cool greys, blues and white under soft white street lamps. Asara and Earth in warm, bright colors. Space always black, with sharp stars and a large blue Earth. Inside a clear, glassy tent as wide as a room on the grey moon plains at night, its walls so thin the stars and a large blue Earth show straight through. Inside the tent there is air, so their helmets are off and lie in the dust. @Aenor, in her smooth pale Earth suit, smiles and holds out a small square of brown chocolate in crinkled silver paper. @Allen, in his scuffed grey Lunar suit, his face uncovered for the first time out here, looks at it with deep suspicion. Their faces in the lower half of the frame, starry sky above."
+  },
+  {
+   "file": "images/04_taste.jpg",
+   "for": "Earth might not be so bad (payoff)",
+   "prompt": "Painted 2D animation style, clean line art, soft cinematic light, vertical 9:16 frame, no text or lettering in the image. Lunar Land in cool greys, blues and white under soft white street lamps. Asara and Earth in warm, bright colors. Space always black, with sharp stars and a large blue Earth. Inside a clear, glassy tent on the grey moon plains at night, stars and a large blue Earth showing straight through its thin walls. Their helmets are off and lie in the dust. @Allen, in his scuffed grey Lunar suit, sits very still holding a half-eaten piece of chocolate in silver paper, eyes wide in amazement. @Aenor, in her smooth pale Earth suit, laughs so hard she holds her stomach. Faces in the lower half of the frame, starry sky above."
+  }
+ ],
+ "video_shot": {
+  "file": "clips/01_open.mp4",
+  "from_image": "images/01_laughing.jpg",
+  "prompt": "Animate this painted 2D frame gently. The girl in the pale space suit laughs and gives a small wave, her blond hair shining softly inside her clear helmet; fine moon dust drifts around her boots; stars twinkle; the large blue Earth hangs still; the camera pushes in very slowly. Keep the painted 2D animation style, the same face and suit, no text, no new characters, no sound needed."
+ },
+ "scenes": [
+  {
+   "video": "clips/01_open.mp4",
+   "img": "images/01_laughing.jpg",
+   "from": 0,
+   "cam0": [
+    384,
+    683,
+    1.0
+   ],
+   "cam1": [
+    384,
+    700,
+    1.06
+   ],
+   "shade": "top"
+  },
+  {
+   "img": "images/01_laughing.jpg",
+   "from": 2,
+   "cam0": [
+    384,
+    760,
+    1.15
+   ],
+   "cam1": [
+    384,
+    800,
+    1.3
+   ],
+   "shade": "top"
+  },
+  {
+   "img": "images/02_tent.jpg",
+   "from": 6,
+   "cam0": [
+    384,
+    700,
+    1.0
+   ],
+   "cam1": [
+    384,
+    660,
+    1.12
+   ],
+   "shade": "top"
+  },
+  {
+   "img": "images/03_chocolate.jpg",
+   "from": 7,
+   "cam0": [
+    384,
+    720,
+    1.05
+   ],
+   "cam1": [
+    384,
+    760,
+    1.2
+   ],
+   "shade": "top"
+  },
+  {
+   "img": "images/04_taste.jpg",
+   "from": 9,
+   "cam0": [
+    384,
+    700,
+    1.0
+   ],
+   "cam1": [
+    384,
+    760,
+    1.18
+   ],
+   "shade": "top"
+  },
+  {
+   "img": "images/01_laughing.jpg",
+   "from": 10,
+   "cam0": [
+    384,
+    640,
+    1.05
+   ],
+   "cam1": [
+    384,
+    688,
+    1.0
+   ],
+   "shade": "bottom"
+  }
+ ]
+}

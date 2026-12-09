@@ -1,0 +1,205 @@
+{
+ "voice": "af_bella",
+ "speed": 1.0,
+ "status": "ready",
+ "cta_rule": "Regular reels end with 'Follow for part N.' only. Every 5th reel (reel_number 5, 10, 15 ...) adds the free-to-read line and \"byline\": true.",
+ "reel": "4.3",
+ "reel_number": 11,
+ "chapter": 4,
+ "byline": false,
+ "notes": "Plan row 4.3: Allen meets the high officials; President Dorne: fear keeps people safe; Lucien at the window. First appearance of Adonis, Dorne and Lucien (no Flow characters; looks from the Look book). Open loop (one of them told him something strange) paid off by Lucien's line.",
+ "sentences": [
+  {
+   "part": "hook",
+   "text": "Fear keeps people safe.",
+   "pause": 0.3,
+   "y": 330,
+   "cap": "Fear keeps / people **safe.**",
+   "title_scale": 150,
+   "say": "Fear, keeps people safe."
+  },
+  {
+   "part": "hook",
+   "text": "One kid heard it, at a table of the most powerful people on the moon.",
+   "pause": 0.35,
+   "y": 300,
+   "cap": "One kid heard it, at a table / of the *most powerful people* | on the moon."
+  },
+  {
+   "part": "hook",
+   "text": "And afterwards, one of them told him something strange.",
+   "pause": 0.5,
+   "y": 300,
+   "cap": "And afterwards, one of them / told him *something strange.*"
+  },
+  {
+   "part": "story",
+   "text": "The president wanted his people even further from the earth people.",
+   "pause": 0.35,
+   "y": 300,
+   "cap": "The *president* wanted his people / *even further* | from the earth people."
+  },
+  {
+   "part": "story",
+   "text": "Everyone nodded. Even his father.",
+   "pause": 0.45,
+   "y": 300,
+   "cap": "Everyone nodded. / Even *his father.*"
+  },
+  {
+   "part": "story",
+   "text": "Allen thought of a girl laughing in the farm rows.",
+   "pause": 0.5,
+   "y": 300,
+   "cap": "Allen thought of a girl / *laughing in the farm rows.*"
+  },
+  {
+   "part": "story",
+   "text": "Later, an official with a crooked smile stopped beside him.",
+   "pause": 0.5,
+   "y": 300,
+   "cap": "Later, an official / with a *crooked smile* | stopped beside him."
+  },
+  {
+   "part": "story",
+   "text": "There will be people who leave Lunar Land someday.",
+   "pause": 0.6,
+   "y": 280,
+   "cap": "*There will be people* / *who leave Lunar Land* | *someday.*",
+   "style": "voice",
+   "hit": true
+  },
+  {
+   "part": "cta",
+   "text": "Follow for part twelve.",
+   "pause": 0.6,
+   "y": 1150,
+   "cap": "**Follow** for part twelve."
+  }
+ ],
+ "caption": "Fear keeps people safe. That's what the president said. Then one official told Allen something strange.\nChapter 4, part 3.\nWhat do you think he meant?\nRead Chapter 4 free on Royal Road: royalroad.com/fiction/206987/longing\n#longingmoonstory #scifi #webnovel #animation #bookstagram",
+ "shots": [
+  {
+   "file": "images/01_dorne.jpg",
+   "for": "title: fear keeps people safe / the president spoke softly",
+   "prompt": "Painted 2D animation style, clean line art, soft cinematic light, vertical 9:16 frame, no text or lettering in the image. Lunar Land in cool greys, blues and white under soft white street lamps. Asara and Earth in warm, bright colors. Space always black, with sharp stars and a large blue Earth. A meeting room deep inside the Lunar Land government building, cool grey walls, soft white light, a long table, no windows. Inside Lunar Land's city shield, so nobody wears a space suit or helmet. At the head of the table sits President Maximilian Dorne, a heavyset man with silver hair, in plain grey official clothes with a deep red collar band, hands folded, speaking calmly, almost gently, with a faint kind smile. Officials in grey clothes with deep red collar bands sit along both sides of the table, listening. His face in the lower half of the frame, dark ceiling above."
+  },
+  {
+   "file": "images/03_table.jpg",
+   "for": "every official nodded / Allen said nothing",
+   "prompt": "Painted 2D animation style, clean line art, soft cinematic light, vertical 9:16 frame, no text or lettering in the image. Lunar Land in cool greys, blues and white under soft white street lamps. Asara and Earth in warm, bright colors. Space always black, with sharp stars and a large blue Earth. At a long meeting table deep inside the Lunar Land government building, cool grey walls, soft white light. Inside Lunar Land's city shield, so nobody wears a space suit or helmet. @Allen, in neat grey and blue Lunar clothes, sits quietly among officials in grey clothes with deep red collar bands, who all nod along. One of his hands is half raised toward the back of his head, then stopping, uneasy. Beside him, his father Adonis, a tall man with black hair going grey at the sides and a slightly lighter red collar band, nods in agreement. Allen's face in the lower half of the frame, dark space above."
+  },
+  {
+   "file": "images/04_lucien.jpg",
+   "for": "an official with a crooked smile / there will be people who leave Lunar Land someday",
+   "prompt": "Painted 2D animation style, clean line art, soft cinematic light, vertical 9:16 frame, no text or lettering in the image. Lunar Land in cool greys, blues and white under soft white street lamps. Asara and Earth in warm, bright colors. Space always black, with sharp stars and a large blue Earth. A long quiet hall in the Lunar Land government tower, a tall window overlooking the glowing city, a huge blue Earth in the black sky. Inside Lunar Land's city shield, so nobody wears a space suit or helmet. Lucien, a lean man with sandy hair a little too long for an official and a crooked, playful smile, in plain grey official clothes with a deep red collar band, stands beside @Allen at the window, speaking lightly. @Allen, in neat grey and blue Lunar clothes, turns to him, surprised. Faces in the lower half of the frame, the window and sky above."
+  }
+ ],
+ "scenes": [
+  {
+   "img": "images/01_dorne.jpg",
+   "from": 0,
+   "cam0": [
+    384,
+    700,
+    1.0
+   ],
+   "cam1": [
+    384,
+    740,
+    1.12
+   ],
+   "shade": "top"
+  },
+  {
+   "img": "images/03_table.jpg",
+   "from": 1,
+   "cam0": [
+    384,
+    688,
+    1.0
+   ],
+   "cam1": [
+    384,
+    700,
+    1.08
+   ],
+   "shade": "top"
+  },
+  {
+   "img": "images/01_dorne.jpg",
+   "from": 3,
+   "cam0": [
+    384,
+    760,
+    1.3
+   ],
+   "cam1": [
+    384,
+    780,
+    1.45
+   ],
+   "shade": "top"
+  },
+  {
+   "img": "images/03_table.jpg",
+   "from": 4,
+   "cam0": [
+    384,
+    760,
+    1.25
+   ],
+   "cam1": [
+    384,
+    780,
+    1.4
+   ],
+   "shade": "top"
+  },
+  {
+   "img": "../part_05/images/04_farm.jpg",
+   "from": 5,
+   "cam0": [
+    384,
+    720,
+    1.05
+   ],
+   "cam1": [
+    384,
+    740,
+    1.15
+   ],
+   "shade": "top"
+  },
+  {
+   "img": "images/04_lucien.jpg",
+   "from": 6,
+   "cam0": [
+    384,
+    688,
+    1.0
+   ],
+   "cam1": [
+    384,
+    740,
+    1.15
+   ],
+   "shade": "top"
+  },
+  {
+   "img": "images/04_lucien.jpg",
+   "from": 8,
+   "cam0": [
+    384,
+    720,
+    1.1
+   ],
+   "cam1": [
+    384,
+    688,
+    1.0
+   ],
+   "shade": "bottom"
+  }
+ ]
+}

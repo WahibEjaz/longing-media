@@ -7,6 +7,8 @@ The script's "scenes" list says which image is on screen and how the camera move
    "cam0": [cx, cy, zoom], "cam1": [cx, cy, zoom],   # pixels of the image scaled to 768 wide; zoom 1 = full width
    "shade": "top" | "bottom",                        # dark gradient behind the text
    "dim": 0.3, "dim_from": sentence index}           # optional darkening (e.g. a warning line)
+A scene may be a moving shot instead of a still: {"video": path, "v_start": seconds into the clip,
+"v_speed": playback speed, "from", "cam0", "cam1", "shade"} (frames are 768 x 1366; the punch-in still applies).
 A scene starts 0.25 s before its first sentence and cross-fades over 0.35 s.
 Captions work exactly as in render2.py: in "cap", ' | ' = new block, ' / ' = new line,
 *word* = accent (blue italic serif), **word** = bold; "y" = top of the block; "cont" continues a block.
@@ -46,10 +48,25 @@ def load_img(path):
         im = im.resize((768, round(h * 768 / w)), Image.LANCZOS)
     return im
 
-IMGS = {}
+def load_clip(path, t0, secs):
+    """Decode a video clip (e.g. a Flow/Veo shot) into 768-wide 9:16 frames at FPS,
+    starting t0 seconds in and lasting secs. Landscape clips are centre-cropped to 9:16."""
+    probe = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
+                            "stream=width,height", "-of", "csv=p=0", path], capture_output=True, text=True, check=True)
+    w, h = map(int, probe.stdout.strip().split(",")[:2])
+    crop = f"crop={int(h * 9 / 16) // 2 * 2}:{h}," if h / w < 16 / 9 - 0.02 else ""
+    ow, oh = 768, 1366
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{t0:.3f}", "-t", f"{secs:.3f}", "-i", path, "-an",
+                          "-vf", f"{crop}scale={ow}:{oh}:flags=lanczos,fps={FPS}", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+                         capture_output=True, check=True).stdout
+    n = len(raw) // (ow * oh * 3)
+    assert n > 0, f"no frames decoded from {path}"
+    return [Image.frombuffer("RGB", (ow, oh), raw[i * ow * oh * 3:(i + 1) * ow * oh * 3]) for i in range(n)]
+
+IMGS, CLIPS = {}, {}
 scenes = []
 for i, sc in enumerate(DATA["scenes"]):
-    if sc["img"] not in IMGS:
+    if "img" in sc and sc["img"] not in IMGS:
         IMGS[sc["img"]] = load_img(os.path.join(ROOT, sc["img"]))
     start = 0.0 if i == 0 else S[sc["from"]]["start"] - LEAD
     scenes.append({**sc, "start": start})
@@ -57,6 +74,12 @@ for i, sc in enumerate(scenes):
     sc["end"] = scenes[i + 1]["start"] if i + 1 < len(scenes) else DUR
     if "dim_from" in sc:
         sc["dim_t"] = S[sc["dim_from"]]["start"] - 0.2
+    if "video" in sc:                                       # a moving shot: {"video": path, "v_start": s, "v_speed": 1}
+        speed = sc.get("v_speed", 1.0)
+        CLIPS[i] = load_clip(os.path.join(ROOT, sc["video"]), sc.get("v_start", 0.0),
+                             (sc["end"] - sc["start"] + XF + 0.2) * speed)
+        sc["img"] = sc.get("img", sc["video"])              # label for logs
+        sc["_clip"] = i
 
 def ease(x):
     x = min(1.0, max(0.0, x))
@@ -82,7 +105,11 @@ SHADES = {"top": grad(980, 225, 1500, 110),        # text near the top, over sky
           "bottom": grad(260, 90, 1080, 225)}       # text near the bottom, over ground
 
 def shot(sc, t):
-    img = IMGS[sc["img"]]
+    if "_clip" in sc:                                       # video frame at this time; holds the last frame if the clip runs out
+        fr_ = CLIPS[sc["_clip"]]
+        img = fr_[min(len(fr_) - 1, max(0, int((t - sc["start"]) * sc.get("v_speed", 1.0) * FPS)))]
+    else:
+        img = IMGS[sc["img"]]
     IW, IH = img.size
     k = ease((t - sc["start"]) / max(0.1, sc["end"] + XF - sc["start"]))
     (x0_, y0_, z0), (x1_, y1_, z1) = sc["cam0"], sc["cam1"]

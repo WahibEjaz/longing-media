@@ -1,0 +1,209 @@
+{
+ "voice": "af_bella",
+ "speed": 1.0,
+ "status": "ready",
+ "cta_rule": "Regular reels end with 'Follow for part N.' only. Every 5th reel (reel_number 5, 10, 15 ...) adds the free-to-read line and \"byline\": true.",
+ "reel": "5.1",
+ "reel_number": 12,
+ "chapter": 5,
+ "byline": false,
+ "notes": "Plan row 5.1: Mason's secret, three boxes of books about Earth from the ruined library; 'Next Tuesday, come with me.' Mason drawn tall from Part 10 on (Wahib, 2 Dec; kept in his chat only, the book is unchanged). Open loop (three hidden boxes) paid off by 'Every one of them was about Earth.', then the cliffhanger.",
+ "sentences": [
+  {
+   "part": "hook",
+   "text": "Mason had a secret too.",
+   "pause": 0.3,
+   "y": 330,
+   "cap": "Mason had / a **secret** too.",
+   "title_scale": 150
+  },
+  {
+   "part": "hook",
+   "text": "Three boxes of old books, hidden all over his room.",
+   "pause": 0.45,
+   "y": 300,
+   "cap": "*Three boxes* of old books, / hidden all over his room."
+  },
+  {
+   "part": "story",
+   "text": "Taken from a guarded library.",
+   "pause": 0.35,
+   "y": 300,
+   "cap": "Taken from a / *guarded library.*"
+  },
+  {
+   "part": "story",
+   "text": "The night the ships came, every guard was pulled away.",
+   "pause": 0.4,
+   "y": 300,
+   "cap": "The night the *ships* came, / every guard was pulled away."
+  },
+  {
+   "part": "story",
+   "text": "So I took as many as I could carry.",
+   "pause": 0.5,
+   "y": 260,
+   "cap": "*So I took as many* / *as I could carry.*",
+   "style": "voice"
+  },
+  {
+   "part": "story",
+   "text": "Every one of them was about Earth.",
+   "pause": 0.4,
+   "y": 300,
+   "cap": "Every one of them / was about **Earth.**",
+   "hit": true
+  },
+  {
+   "part": "story",
+   "text": "Forests. Oceans. Skies that weren't black, but blue.",
+   "pause": 0.5,
+   "y": 300,
+   "cap": "*Forests. Oceans.* | Skies that weren't black, / but **blue.**"
+  },
+  {
+   "part": "story",
+   "text": "If we hate them so much, why do we have all these books about them?",
+   "pause": 0.6,
+   "y": 260,
+   "cap": "*If we hate them so much,* | *why do we have* / *all these books about them?*",
+   "style": "voice"
+  },
+  {
+   "part": "story",
+   "text": "Next Tuesday, come with me. I want you to meet someone.",
+   "pause": 0.6,
+   "y": 260,
+   "cap": "*Next Tuesday, come with me.* | *I want you* / *to meet someone.*",
+   "style": "voice",
+   "hit": true
+  },
+  {
+   "part": "cta",
+   "text": "Follow for part thirteen.",
+   "pause": 0.6,
+   "y": 1150,
+   "cap": "**Follow** for part thirteen."
+  }
+ ],
+ "caption": "Mason had a secret too. Three boxes of books about Earth, hidden all over his room.\nChapter 5, part 1.\nWhat would you risk to read a forbidden book?\nRead Chapter 5 free on Royal Road: royalroad.com/fiction/206987/longing\n#longingmoonstory #scifi #webnovel #animation #bookstagram",
+ "shots": [
+  {
+   "file": "images/01_boxes.jpg",
+   "for": "title: Mason had a secret too / three boxes",
+   "prompt": "Painted 2D animation style, clean line art, soft cinematic light, vertical 9:16 frame, no text or lettering in the image. Lunar Land in cool greys, blues and white under soft white street lamps. Asara and Earth in warm, bright colors. Space always black, with sharp stars and a large blue Earth. Mason's messy bedroom in Lunar Land at night: wires hanging from the shelves, half-built gadgets on every surface (a lamp, an old radio, a small black box with a bent antenna), soft lamp light, a small window with a huge blue Earth. Inside Lunar Land's city shield, so nobody wears a space suit or helmet. Mason, a tall boy about as tall as Allen, with curly brown hair that never stays flat and a wide grin, in plain grey Lunar clothes, kneels on the floor pulling an old cardboard box out from under his bed, grinning with excitement, two more boxes beside him. @Allen, in plain grey and blue Lunar clothes, sits on the bed watching, curious. Faces in the lower half of the frame, shelves and dark space above."
+  },
+  {
+   "file": "images/02_books.jpg",
+   "for": "books, dozens of them, old and worn / every one was about Earth",
+   "prompt": "Painted 2D animation style, clean line art, soft cinematic light, vertical 9:16 frame, no text or lettering in the image. Lunar Land in cool greys, blues and white under soft white street lamps. Asara and Earth in warm, bright colors. Space always black, with sharp stars and a large blue Earth. Close-up, seen from above, of an open cardboard box full of old, worn books with faded plain covers and stained, torn page edges, no lettering anywhere. One book lies open on top showing a painted picture of a deep green forest under a bright blue sky. Two hands in grey and blue Lunar sleeves lift it carefully. Soft lamp light in a messy bedroom with wires on the floor. Keep the top third darker."
+  },
+  {
+   "file": "images/03_library.jpg",
+   "for": "a guarded library at the edge of the colony / the night the earth ships came",
+   "prompt": "Painted 2D animation style, clean line art, soft cinematic light, vertical 9:16 frame, no text or lettering in the image. Lunar Land in cool greys, blues and white under soft white street lamps. Asara and Earth in warm, bright colors. Space always black, with sharp stars and a large blue Earth. The ruined old library at the very edge of Lunar Land at night, where the glow of the city shield runs thin overhead, broken shelves and fallen books, no guards anywhere. Inside Lunar Land's city shield, so nobody wears a space suit or helmet. Mason, a tall boy about as tall as Allen, with curly brown hair that never stays flat and a wide grin, in plain grey Lunar clothes, sneaks out through a broken doorway carrying a tall stack of old books in his arms, grinning. High in the black sky above the city, a ring of large white Earth ships hangs beside a huge blue Earth. Leave the top third mostly sky."
+  },
+  {
+   "file": "images/04_blue.jpg",
+   "for": "forests, oceans, blue skies / if we hate them so much",
+   "prompt": "Painted 2D animation style, clean line art, soft cinematic light, vertical 9:16 frame, no text or lettering in the image. Lunar Land in cool greys, blues and white under soft white street lamps. Asara and Earth in warm, bright colors. Space always black, with sharp stars and a large blue Earth. Mason's messy bedroom in Lunar Land at night, soft lamp light, old books open all over the floor. Inside Lunar Land's city shield, so nobody wears a space suit or helmet. Mason, a tall boy about as tall as Allen, with curly brown hair that never stays flat and a wide grin, in plain grey Lunar clothes, sits on the floor holding open an old book with a picture of a wide green field under a big blue sky, looking at it quietly, serious and longing. @Allen, in plain grey and blue Lunar clothes, sits beside him among the books, watching his friend. Faces in the lower half of the frame, dark shelves above."
+  },
+  {
+   "file": "images/05_door.jpg",
+   "for": "next Tuesday, come with me, I want you to meet someone",
+   "prompt": "Painted 2D animation style, clean line art, soft cinematic light, vertical 9:16 frame, no text or lettering in the image. Lunar Land in cool greys, blues and white under soft white street lamps. Asara and Earth in warm, bright colors. Space always black, with sharp stars and a large blue Earth. The doorway of Mason's messy bedroom in Lunar Land in the evening, soft lamp light, wires hanging from the shelves. Inside Lunar Land's city shield, so nobody wears a space suit or helmet. @Allen, in plain grey and blue Lunar clothes, stands at the door about to leave, turning back with a small secretive smile. Inside the room, Mason, a tall boy about as tall as Allen, with curly brown hair that never stays flat and a wide grin, in plain grey Lunar clothes, sits up among open old books, eyebrows raised in surprise. Faces in the lower half of the frame, dark space above."
+  }
+ ],
+ "scenes": [
+  {
+   "img": "images/01_boxes.jpg",
+   "from": 0,
+   "cam0": [
+    384,
+    700,
+    1.0
+   ],
+   "cam1": [
+    384,
+    740,
+    1.12
+   ],
+   "shade": "top"
+  },
+  {
+   "img": "images/03_library.jpg",
+   "from": 2,
+   "cam0": [
+    384,
+    688,
+    1.0
+   ],
+   "cam1": [
+    384,
+    720,
+    1.12
+   ],
+   "shade": "top"
+  },
+  {
+   "img": "images/02_books.jpg",
+   "from": 5,
+   "cam0": [
+    384,
+    700,
+    1.0
+   ],
+   "cam1": [
+    384,
+    720,
+    1.15
+   ],
+   "shade": "top"
+  },
+  {
+   "img": "images/04_blue.jpg",
+   "from": 6,
+   "cam0": [
+    384,
+    700,
+    1.0
+   ],
+   "cam1": [
+    384,
+    760,
+    1.15
+   ],
+   "shade": "top"
+  },
+  {
+   "img": "images/05_door.jpg",
+   "from": 8,
+   "cam0": [
+    384,
+    700,
+    1.0
+   ],
+   "cam1": [
+    384,
+    740,
+    1.12
+   ],
+   "shade": "top"
+  },
+  {
+   "img": "images/05_door.jpg",
+   "from": 9,
+   "cam0": [
+    384,
+    740,
+    1.12
+   ],
+   "cam1": [
+    384,
+    688,
+    1.0
+   ],
+   "shade": "bottom"
+  }
+ ]
+}
