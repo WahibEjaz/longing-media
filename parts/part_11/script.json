@@ -23,21 +23,21 @@
    "text": "One kid heard it, at a table of the most powerful people on the moon.",
    "pause": 0.35,
    "y": 300,
-   "cap": "One kid heard it, at a table / of the *most powerful people* | on the moon."
+   "cap": "One kid heard it, / at a table of | the *most powerful people* / on the moon."
   },
   {
    "part": "hook",
    "text": "And afterwards, one of them told him something strange.",
    "pause": 0.5,
    "y": 300,
-   "cap": "And afterwards, one of them / told him *something strange.*"
+   "cap": "And afterwards, / one of them told him | *something strange.*"
   },
   {
    "part": "story",
    "text": "The president wanted his people even further from the earth people.",
    "pause": 0.35,
    "y": 300,
-   "cap": "The *president* wanted his people / *even further* | from the earth people."
+   "cap": "The *president* wanted / his people *even further* | from the earth people."
   },
   {
    "part": "story",
@@ -51,7 +51,7 @@
    "text": "Allen thought of a girl laughing in the farm rows.",
    "pause": 0.5,
    "y": 300,
-   "cap": "Allen thought of a girl / *laughing in the farm rows.*"
+   "cap": "Allen thought of a girl / *laughing* | in the *farm rows.*"
   },
   {
    "part": "story",
@@ -100,14 +100,14 @@
    "img": "images/01_dorne.jpg",
    "from": 0,
    "cam0": [
-    384,
-    700,
-    1.0
+    330,
+    860,
+    1.5
    ],
    "cam1": [
-    384,
-    740,
-    1.12
+    330,
+    880,
+    1.6
    ],
    "shade": "top"
   },
@@ -130,14 +130,14 @@
    "img": "images/01_dorne.jpg",
    "from": 3,
    "cam0": [
-    384,
-    760,
-    1.3
+    330,
+    900,
+    1.65
    ],
    "cam1": [
-    384,
-    780,
-    1.45
+    330,
+    920,
+    1.8
    ],
    "shade": "top"
   },
@@ -202,5 +202,6 @@
    "shade": "bottom"
   }
  ],
- "flow_images_made": "2026-12-09"
+ "flow_images_made": "2026-12-09",
+ "cover_time": 1.0
 }

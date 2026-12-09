@@ -36,7 +36,7 @@
    "text": "The night the ships came, every guard was pulled away.",
    "pause": 0.4,
    "y": 300,
-   "cap": "The night the *ships* came, / every guard was pulled away."
+   "cap": "The night the *ships* came, | every guard / was pulled away."
   },
   {
    "part": "story",
@@ -66,7 +66,7 @@
    "text": "If we hate them so much, why do we have all these books about them?",
    "pause": 0.6,
    "y": 260,
-   "cap": "*If we hate them so much,* | *why do we have* / *all these books about them?*",
+   "cap": "*If we hate them so much,* | *why do we have all* / *these books about them?*",
    "style": "voice"
   },
   {
@@ -74,7 +74,7 @@
    "text": "Next Tuesday, come with me. I want you to meet someone.",
    "pause": 0.6,
    "y": 260,
-   "cap": "*Next Tuesday, come with me.* | *I want you* / *to meet someone.*",
+   "cap": "*Next Tuesday,* / *come with me.* | *I want you* / *to meet someone.*",
    "style": "voice",
    "hit": true
   },
@@ -142,6 +142,21 @@
     384,
     720,
     1.12
+   ],
+   "shade": "top"
+  },
+  {
+   "img": "images/03_library.jpg",
+   "from": 4,
+   "cam0": [
+    340,
+    900,
+    1.5
+   ],
+   "cam1": [
+    340,
+    920,
+    1.65
    ],
    "shade": "top"
   },

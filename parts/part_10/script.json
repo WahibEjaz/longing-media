@@ -29,14 +29,14 @@
    "text": "On day sixteen, she was standing in the dust, laughing.",
    "pause": 0.35,
    "y": 300,
-   "cap": "On *day sixteen,* / she was standing in the dust, | **laughing.**"
+   "cap": "On *day sixteen,* / she was standing | in the dust, / **laughing.**"
   },
   {
    "part": "story",
    "text": "We never actually planned when to meet.",
    "pause": 0.35,
    "y": 260,
-   "cap": "*We never actually planned* / *when to meet.*",
+   "cap": "*We never actually* / *planned when to meet.*",
    "style": "voice"
   },
   {
@@ -60,7 +60,7 @@
    "text": "Then a tiny frame unfolded into a clear tent around them.",
    "pause": 0.35,
    "y": 300,
-   "cap": "Then a tiny frame unfolded / into a *clear tent* around them."
+   "cap": "Then a tiny frame / unfolded into | a *clear tent* / around them."
   },
   {
    "part": "story",
@@ -84,15 +84,14 @@
    "y": 280,
    "cap": "*Earth might not* / *be so bad.*",
    "style": "voice",
-   "hit": true,
-   "big": true
+   "hit": true
   },
   {
    "part": "cta",
    "text": "Chapter four is free to read on Royal Road. The link is in the caption.",
    "pause": 0.5,
    "y": 1150,
-   "cap": "*Chapter four* is free to read / on **Royal Road.** | The link is / in the caption."
+   "cap": "*Chapter four* / is free to read | on **Royal Road.** | The link is / in the caption."
   },
   {
    "part": "cta",
@@ -150,16 +149,31 @@
   },
   {
    "img": "images/01_laughing.jpg",
-   "from": 2,
+   "from": 3,
    "cam0": [
     384,
     760,
-    1.15
+    1.3
    ],
    "cam1": [
     384,
-    800,
-    1.3
+    780,
+    1.45
+   ],
+   "shade": "top"
+  },
+  {
+   "img": "../part_09/images/01_waiting.jpg",
+   "from": 5,
+   "cam0": [
+    384,
+    700,
+    1.0
+   ],
+   "cam1": [
+    384,
+    720,
+    1.12
    ],
    "shade": "top"
   },

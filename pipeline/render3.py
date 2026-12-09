@@ -121,10 +121,10 @@ def shot(sc, t):
     cx, cy, z = x0_ + (x1_ - x0_) * k, y0_ + (y1_ - y0_) * k, z0 + (z1 - z0) * k
     if sc is scenes[0] and t < PUNCH:                      # scroll-stopper: settle from a punch-in
         z *= 1 + 0.09 * (1 - ease(t / PUNCH))
-    vw = IW / z
-    vh = vw * H / W
-    x0 = min(max(cx - vw / 2, 0), IW - vw)
-    y0 = min(max(cy - vh / 2, 0), IH - vh)
+    vw = min(IW / z, IW)
+    vh = min(vw * H / W, IH)                               # exact 16:9 images are a hair shorter than 9:16 at 1080x1920
+    x0 = max(0, min(max(cx - vw / 2, 0), IW - vw))
+    y0 = max(0, min(max(cy - vh / 2, 0), IH - vh))
     fr = img.resize((W, H), Image.BICUBIC, box=(x0, y0, x0 + vw, y0 + vh)).convert("RGBA")
     dim = sc.get("dim", 0) * fade(t, sc["dim_t"], sc["end"] + 1, 0.4) if "dim_t" in sc else 0
     if dim:
