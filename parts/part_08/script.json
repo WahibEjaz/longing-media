@@ -1,7 +1,7 @@
 {
  "voice": "af_bella",
  "speed": 1.0,
- "status": "ready",
+ "status": "posted",
  "cta_rule": "Regular reels end with 'Follow for part N.' only. Every 5th reel (reel_number 5, 10, 15 ...) adds the free-to-read line and \"byline\": true.",
  "byline": false,
  "reel": "3.3",
