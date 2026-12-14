@@ -90,14 +90,14 @@
    "part": "cta",
    "text": "Chapter four is free to read on Royal Road. The link is in the caption.",
    "pause": 0.5,
-   "y": 1150,
+   "y": 1600,
    "cap": "*Chapter four* / is free to read | on **Royal Road.** | The link is / in the caption."
   },
   {
    "part": "cta",
    "text": "Follow for part eleven.",
    "pause": 0.6,
-   "y": 1150,
+   "y": 1600,
    "cap": "**Follow** for part eleven."
   }
  ],
